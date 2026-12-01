@@ -1,5 +1,10 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.17.0 — Kayıt Ol ve Şifremi Unuttum
+- **Kayıt Ol:** Giriş ekranında yeni **Kayıt Ol** düğmesi. Hesap adı, e-posta ve şifre (en az 6 karakter) yazıp hesap açılır. Artık ilk girişte hesap kendiliğinden açılmaz; önce kayıt olmak gerekir. Eski hesaplar aynen çalışır.
+- **Şifremi Unuttum:** Hesap adını ya da e-postanı yaz, e-postana 6 haneli kod gelir. Kodu ve yeni şifreni yazınca şifren değişir (kod 15 dakika geçerli). Bunun çalışması için sunucuyu açan kişinin sunucu penceresinde bir kez `eposta <gmail adresi> <Google uygulama şifresi>` ayarını yapması gerekir. E-postası olmayan eski hesapların şifresini sunucu sahibi `sifre` komutuyla değiştirir.
+- Giriş ekranı son kullandığın hesap adını hatırlar (şifreyi kaydetmez).
+
 ## v0.16.2 — GM komutları, sunucu kendini günceller
 - **GM komutları:** Sunucu penceresine `gm <hesap adı>` yazınca o hesaba GM yetkisi verilir (tekrar yazınca alınır). GM, oyunda sohbete yazar:
   - `/para 5000` altın, `/seviye 20` seviye, `/tp 10000` tecrübe
