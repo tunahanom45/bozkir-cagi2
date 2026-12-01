@@ -1,5 +1,13 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.16.0 — Evcil hayvanlar (pet)
+- **Sandıkları senin yerine toplayan evcil hayvanlar!** Tüccar Ayaz'dan satın al, çantada eşyaya tıklayıp **Çağır** de. Pet peşinden gelir, yakına düşen **senin** sandıklarına koşar, açar ve eşyaları çantana koyar. Tekrar tıklayıp **Geri gönder** diyebilirsin.
+  - **Bozkurt Yavrusu** — 600 altın, 12 m'deki sandıkları toplar.
+  - **Kızıl Tilki** — 1500 altın, Sv 10, 15 m, daha hızlı.
+  - **Şahin** — 3500 altın, Sv 18, 20 m; uçarak gider.
+  - Çantan doluysa pet sandığı bırakır ve haber verir. Diğer oyuncuların petlerini de görürsün.
+- **Güncelleme denetimi:** Oyun açıldıktan sonra yeni sürümü kendisi de kontrol eder; açılıştaki güncelleyici indiremediyse oyun indirir. İndiremezse nedenini giriş ekranında yazar ve oyun klasörüne `guncelleme_log.txt` bırakır.
+
 ## v0.15.4 — Unutulan hesap ve şifre
 - Sunucu penceresi açılınca **kayıtlı hesap adlarını ve karakterlerini** yazar; hesap adını unutan oradan bakabilir.
 - **Şifre sıfırlama:** Sunucunun çalıştığı bilgisayardan (sunucu adresi 127.0.0.1) hesap adıyla ve **yeni bir şifreyle** girilirse şifre yenilenir. Arkadaşların başka bilgisayardan bağlandığı için onların hesaplarında bu çalışmaz; onların şifresi değiştirilemez.

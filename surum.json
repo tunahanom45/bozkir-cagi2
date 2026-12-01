@@ -1,7 +1,7 @@
 {
-  "version": "0.15.4",
-  "pck": "oyun_0.15.4.pck",
-  "sha256": "9ac61f07483cbbb68da37a88d2c4b28de33bcfbcaf82af7f0084b7bfc464d35b",
+  "version": "0.16.0",
+  "pck": "oyun_0.16.0.pck",
+  "sha256": "d5e01355ffcb3e1042d326ff5c805c4175e8e305125fb3b6f46b98ce9a33e82c",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- Sunucu penceresi açılınca **kayıtlı hesap adlarını ve karakterlerini** yazar; hesap adını unutan oradan bakabilir.\n- **Şifre sıfırlama:** Sunucunun çalıştığı bilgisayardan (sunucu adresi 127.0.0.1) hesap adıyla ve **yeni bir şifreyle** girilirse şifre yenilenir. Arkadaşların başka bilgisayardan bağlandığı için onların hesaplarında bu çalışmaz; onların şifresi değiştirilemez."
+  "notes": "- **Sandıkları senin yerine toplayan evcil hayvanlar!** Tüccar Ayaz'dan satın al, çantada eşyaya tıklayıp **Çağır** de. Pet peşinden gelir, yakına düşen **senin** sandıklarına koşar, açar ve eşyaları çantana koyar. Tekrar tıklayıp **Geri gönder** diyebilirsin.\n  - **Bozkurt Yavrusu** — 600 altın, 12 m'deki sandıkları toplar.\n  - **Kızıl Tilki** — 1500 altın, Sv 10, 15 m, daha hızlı.\n  - **Şahin** — 3500 altın, Sv 18, 20 m; uçarak gider.\n  - Çantan doluysa pet sandığı bırakır ve haber verir. Diğer oyuncuların petlerini de görürsün.\n- **Güncelleme denetimi:** Oyun açıldıktan sonra yeni sürümü kendisi de kontrol eder; açılıştaki güncelleyici indiremediyse oyun indirir. İndiremezse nedenini giriş ekranında yazar ve oyun klasörüne `guncelleme_log.txt` bırakır."
 }
