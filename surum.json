@@ -1,7 +1,7 @@
 {
-  "version": "0.16.0",
-  "pck": "oyun_0.16.0.pck",
-  "sha256": "d5e01355ffcb3e1042d326ff5c805c4175e8e305125fb3b6f46b98ce9a33e82c",
+  "version": "0.16.1",
+  "pck": "oyun_0.16.1.pck",
+  "sha256": "b6274454823dcacccf599ab30e106ca25152e0bee00a0145795b58e2b298c4f0",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Sandıkları senin yerine toplayan evcil hayvanlar!** Tüccar Ayaz'dan satın al, çantada eşyaya tıklayıp **Çağır** de. Pet peşinden gelir, yakına düşen **senin** sandıklarına koşar, açar ve eşyaları çantana koyar. Tekrar tıklayıp **Geri gönder** diyebilirsin.\n  - **Bozkurt Yavrusu** — 600 altın, 12 m'deki sandıkları toplar.\n  - **Kızıl Tilki** — 1500 altın, Sv 10, 15 m, daha hızlı.\n  - **Şahin** — 3500 altın, Sv 18, 20 m; uçarak gider.\n  - Çantan doluysa pet sandığı bırakır ve haber verir. Diğer oyuncuların petlerini de görürsün.\n- **Güncelleme denetimi:** Oyun açıldıktan sonra yeni sürümü kendisi de kontrol eder; açılıştaki güncelleyici indiremediyse oyun indirir. İndiremezse nedenini giriş ekranında yazar ve oyun klasörüne `guncelleme_log.txt` bırakır."
+  "notes": "- **Şifre sıfırlama artık yalnızca sunucu penceresinden:** Sunucuyu açan kişi pencereye yazar:\n  - `hesaplar` → kayıtlı hesapları ve karakterleri listeler\n  - `sifre <hesap adı> <yeni şifre>` → o hesabın şifresini değiştirir\n  - Oyundan yanlış şifreyle girerek şifre değiştirme kaldırıldı.\n- **Giriş takılırsa uyarı:** Sunucu 8 saniyede yanıt vermezse (genelde sunucu eski sürümde açık kaldığında) giriş ekranında \"sunucuyu yeniden başlat\" uyarısı çıkar."
 }

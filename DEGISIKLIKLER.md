@@ -1,5 +1,12 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.16.1 — Şifre sıfırlama sunucu penceresinden
+- **Şifre sıfırlama artık yalnızca sunucu penceresinden:** Sunucuyu açan kişi pencereye yazar:
+  - `hesaplar` → kayıtlı hesapları ve karakterleri listeler
+  - `sifre <hesap adı> <yeni şifre>` → o hesabın şifresini değiştirir
+  - Oyundan yanlış şifreyle girerek şifre değiştirme kaldırıldı.
+- **Giriş takılırsa uyarı:** Sunucu 8 saniyede yanıt vermezse (genelde sunucu eski sürümde açık kaldığında) giriş ekranında "sunucuyu yeniden başlat" uyarısı çıkar.
+
 ## v0.16.0 — Evcil hayvanlar (pet)
 - **Sandıkları senin yerine toplayan evcil hayvanlar!** Tüccar Ayaz'dan satın al, çantada eşyaya tıklayıp **Çağır** de. Pet peşinden gelir, yakına düşen **senin** sandıklarına koşar, açar ve eşyaları çantana koyar. Tekrar tıklayıp **Geri gönder** diyebilirsin.
   - **Bozkurt Yavrusu** — 600 altın, 12 m'deki sandıkları toplar.
