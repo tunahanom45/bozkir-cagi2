@@ -1,7 +1,7 @@
 {
-  "version": "0.16.1",
-  "pck": "oyun_0.16.1.pck",
-  "sha256": "b6274454823dcacccf599ab30e106ca25152e0bee00a0145795b58e2b298c4f0",
+  "version": "0.16.2",
+  "pck": "oyun_0.16.2.pck",
+  "sha256": "dd15d5c02b912b373570d7eefa5785e7d018768ca76a4a65cd201c7ccd958143",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Şifre sıfırlama artık yalnızca sunucu penceresinden:** Sunucuyu açan kişi pencereye yazar:\n  - `hesaplar` → kayıtlı hesapları ve karakterleri listeler\n  - `sifre <hesap adı> <yeni şifre>` → o hesabın şifresini değiştirir\n  - Oyundan yanlış şifreyle girerek şifre değiştirme kaldırıldı.\n- **Giriş takılırsa uyarı:** Sunucu 8 saniyede yanıt vermezse (genelde sunucu eski sürümde açık kaldığında) giriş ekranında \"sunucuyu yeniden başlat\" uyarısı çıkar."
+  "notes": "- **GM komutları:** Sunucu penceresine `gm <hesap adı>` yazınca o hesaba GM yetkisi verilir (tekrar yazınca alınır). GM, oyunda sohbete yazar:\n  - `/para 5000` altın, `/seviye 20` seviye, `/tp 10000` tecrübe\n  - `/stat atk 100` (atk, def, hp, mp) kalıcı ek statü; `/stat atk 0` sıfırlar\n  - `/esya silah_4 1 +7` eşya (silah_N, zirh_N gibi kısa adlar sınıfına göre çevrilir); `/esyalar kolye` liste; `/kortasi 10`\n  - `/can` can-mana doldur, `/olumsuz` ölümsüzlük, `/git golge` ışınlan (koy, golge, kuzey, canavar türü ya da x z), `/beceri` beceri puanlarını geri al, `/yardim`\n  - GM olmayanlar bu komutları kullanamaz.\n- **Sunucu kendini günceller:** Sunucu açılışta ve 10 dakikada bir yeni sürüme bakar. Bulursa indirir, oyunculara 60 saniye önceden haber verir, kaydedip **kendini yeniden başlatır**. Bundan sonra güncellemelerde sunucu penceresini kapatıp açmana gerek yok; sadece oyununu kapatıp aç."
 }

@@ -1,5 +1,14 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.16.2 — GM komutları, sunucu kendini günceller
+- **GM komutları:** Sunucu penceresine `gm <hesap adı>` yazınca o hesaba GM yetkisi verilir (tekrar yazınca alınır). GM, oyunda sohbete yazar:
+  - `/para 5000` altın, `/seviye 20` seviye, `/tp 10000` tecrübe
+  - `/stat atk 100` (atk, def, hp, mp) kalıcı ek statü; `/stat atk 0` sıfırlar
+  - `/esya silah_4 1 +7` eşya (silah_N, zirh_N gibi kısa adlar sınıfına göre çevrilir); `/esyalar kolye` liste; `/kortasi 10`
+  - `/can` can-mana doldur, `/olumsuz` ölümsüzlük, `/git golge` ışınlan (koy, golge, kuzey, canavar türü ya da x z), `/beceri` beceri puanlarını geri al, `/yardim`
+  - GM olmayanlar bu komutları kullanamaz.
+- **Sunucu kendini günceller:** Sunucu açılışta ve 10 dakikada bir yeni sürüme bakar. Bulursa indirir, oyunculara 60 saniye önceden haber verir, kaydedip **kendini yeniden başlatır**. Bundan sonra güncellemelerde sunucu penceresini kapatıp açmana gerek yok; sadece oyununu kapatıp aç.
+
 ## v0.16.1 — Şifre sıfırlama sunucu penceresinden
 - **Şifre sıfırlama artık yalnızca sunucu penceresinden:** Sunucuyu açan kişi pencereye yazar:
   - `hesaplar` → kayıtlı hesapları ve karakterleri listeler
