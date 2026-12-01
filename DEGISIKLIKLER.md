@@ -1,5 +1,9 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.15.4 — Unutulan hesap ve şifre
+- Sunucu penceresi açılınca **kayıtlı hesap adlarını ve karakterlerini** yazar; hesap adını unutan oradan bakabilir.
+- **Şifre sıfırlama:** Sunucunun çalıştığı bilgisayardan (sunucu adresi 127.0.0.1) hesap adıyla ve **yeni bir şifreyle** girilirse şifre yenilenir. Arkadaşların başka bilgisayardan bağlandığı için onların hesaplarında bu çalışmaz; onların şifresi değiştirilemez.
+
 ## v0.15.3 — Kamplarda büyük portal
 - Gölge Kampı ve Kuzey Kampı'ndaki küçük yolculuk taşının yerine köydeki gibi büyük **Işınlanma Portalı** geldi (kamp ateşinin kuzeyinde, Bilge Ata'nın arkasında). E ile köye ya da diğer haritaya gidilir.
 

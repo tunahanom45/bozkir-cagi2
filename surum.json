@@ -1,7 +1,7 @@
 {
-  "version": "0.15.3",
-  "pck": "oyun_0.15.3.pck",
-  "sha256": "e7bb1b6b1765720445c99b68d3e5da940c89846d97c3eb1cdbeac6467f4d9762",
+  "version": "0.15.4",
+  "pck": "oyun_0.15.4.pck",
+  "sha256": "9ac61f07483cbbb68da37a88d2c4b28de33bcfbcaf82af7f0084b7bfc464d35b",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- Gölge Kampı ve Kuzey Kampı'ndaki küçük yolculuk taşının yerine köydeki gibi büyük **Işınlanma Portalı** geldi (kamp ateşinin kuzeyinde, Bilge Ata'nın arkasında). E ile köye ya da diğer haritaya gidilir."
+  "notes": "- Sunucu penceresi açılınca **kayıtlı hesap adlarını ve karakterlerini** yazar; hesap adını unutan oradan bakabilir.\n- **Şifre sıfırlama:** Sunucunun çalıştığı bilgisayardan (sunucu adresi 127.0.0.1) hesap adıyla ve **yeni bir şifreyle** girilirse şifre yenilenir. Arkadaşların başka bilgisayardan bağlandığı için onların hesaplarında bu çalışmaz; onların şifresi değiştirilemez."
 }
