@@ -1,7 +1,7 @@
 {
-  "version": "0.18.0",
-  "pck": "oyun_0.18.0.pck",
-  "sha256": "94df3afe810fe32238d6dab7d35604f8e2c1659b54f41bacbd64cf3562891a76",
+  "version": "0.19.0",
+  "pck": "oyun_0.19.0.pck",
+  "sha256": "88c7bd04242dccbee6336b9fde2f829d7ad3ad4006b731442a4806bd99d1687d",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Etkinlikler:** Her akşam 20:00–21:00 arası **2 kat tecrübe**, 21:00–22:00 arası **2 kat ganimet** (sunucu saatine göre). Etkinlik başlayınca sohbette duyurulur, sol üstte kalan süre görünür. GM `/etkinlik tp 2 60`, `/etkinlik dusme 2 30`, `/etkinlik bitir` ile elle başlatıp bitirebilir (sunucu penceresinde de `etkinlik ...` çalışır).\n- **Sıralama (O tuşu):** Seviye, öldürme ve altına göre ilk 10 oyuncu. Kendi adın sarı görünür. Her oyuncunun canavar öldürme sayısı artık tutuluyor.\n- **Takas:** Sohbete `/takas <oyuncu adı>` yaz. Karşı taraf kabul edince takas penceresi açılır: çantadan en fazla 6 eşya ve altın koy, iki taraf da **Kilitle**, sonra **Onayla**. Bir şey değişirse kilitler açılır. Uzaklaşınca, ölünce ya da harita değişince takas iptal olur. Sunucu her şeyi son anda tekrar kontrol eder; eşya kopyalanamaz.\n- **Silah Evrimi:** Kuşandığın silah, kestiğin her canavarı sayar (seviyene yakın canavarlar sayılır). 300 öldürmede **Evrim I** (+%8 saldırı), 1500'de **Evrim II** (+%16), 4000'de **Evrim III** (+%28). Silah altın, mavi ve mor renkte parlar; diğer oyuncular da görür. Silahın bilgisinde kaç öldürme kaldığı yazar. GM testi için `/evrim 0-3`."
+  "notes": "- **Kor Ocağı penceresi:** Demirci'de E'ye basınca yeni bir pencere açılır. Solda kuşandığın ve çantandaki eşyalar (+ seviyeleriyle), sağda seçtiğin eşya: büyük başarı yüzdesi, statın kaçtan kaça çıkacağı, gereken Kor Taşı ve altın. **Bas** düğmesiyle artı basılır; pencere kapanmaz, art arda basabilirsin. Başarıda yeşil parıltı, başarısızlıkta kırmızı sarsıntı.\n- **Koruma Mührü (yeni eşya):** Kor Ocağı'nda \"Koruma Mührü kullan\" işaretlenirse başarısız olunca eşyanın seviyesi düşmez. Her denemede bir mühür harcanır. Tüccar'da 600 altına satılır; canavarlardan nadiren, boss'lardan sık düşer.\n- **Yeni eşya resimleri:** Bütün eşyaların resimleri yeniden çizildi: daha net ışık ve gölge. Başlıklar artık kürk miğfer, Kor Taşı parlayan bir kristal, petlerin kendi resimleri var. Tüccar listesinde ve \"Aldın:\" yazılarında da eşya resmi görünür.\n- Takas penceresi artık sohbet kutusunun üstüne binmiyor."
 }

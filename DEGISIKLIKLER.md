@@ -1,5 +1,11 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.19.0 — Yeni Kor Ocağı ve Yeni Eşya Resimleri
+- **Kor Ocağı penceresi:** Demirci'de E'ye basınca yeni bir pencere açılır. Solda kuşandığın ve çantandaki eşyalar (+ seviyeleriyle), sağda seçtiğin eşya: büyük başarı yüzdesi, statın kaçtan kaça çıkacağı, gereken Kor Taşı ve altın. **Bas** düğmesiyle artı basılır; pencere kapanmaz, art arda basabilirsin. Başarıda yeşil parıltı, başarısızlıkta kırmızı sarsıntı.
+- **Koruma Mührü (yeni eşya):** Kor Ocağı'nda "Koruma Mührü kullan" işaretlenirse başarısız olunca eşyanın seviyesi düşmez. Her denemede bir mühür harcanır. Tüccar'da 600 altına satılır; canavarlardan nadiren, boss'lardan sık düşer.
+- **Yeni eşya resimleri:** Bütün eşyaların resimleri yeniden çizildi: daha net ışık ve gölge. Başlıklar artık kürk miğfer, Kor Taşı parlayan bir kristal, petlerin kendi resimleri var. Tüccar listesinde ve "Aldın:" yazılarında da eşya resmi görünür.
+- Takas penceresi artık sohbet kutusunun üstüne binmiyor.
+
 ## v0.18.0 — Etkinlikler, Sıralama, Takas ve Silah Evrimi
 - **Etkinlikler:** Her akşam 20:00–21:00 arası **2 kat tecrübe**, 21:00–22:00 arası **2 kat ganimet** (sunucu saatine göre). Etkinlik başlayınca sohbette duyurulur, sol üstte kalan süre görünür. GM `/etkinlik tp 2 60`, `/etkinlik dusme 2 30`, `/etkinlik bitir` ile elle başlatıp bitirebilir (sunucu penceresinde de `etkinlik ...` çalışır).
 - **Sıralama (O tuşu):** Seviye, öldürme ve altına göre ilk 10 oyuncu. Kendi adın sarı görünür. Her oyuncunun canavar öldürme sayısı artık tutuluyor.
