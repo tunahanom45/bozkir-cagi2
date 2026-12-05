@@ -1,7 +1,10 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.21.1 — Oto Av alanı küçültüldü
+- Oto av alanı artık sabit 20 m değil, **sınıfının saldırı mesafesi + 2 m**: Savaşçı 5 m, Büyücü ve Şifacı 14 m, Okçu 16 m. Karakter yerinden pek ayrılmadan yakınına gelen canavarlara saldırır; yerdeki halka da bu boyutta çizilir.
+
 ## v0.21.0 — Oto Av
-- **Oto Av (V tuşu ya da mini haritanın altındaki düğme):** Açtığın yerin çevresindeki 20 metrelik alanda karakterin canavarlara kendiliğinden **normal saldırı** yapar; yetenek kullanmaz. Alan yerde yeşil bir halkayla görünür. Alanın dışına çıkan canavarları kovalamaz, uzaklaşırsa merkeze döner.
+- **Oto Av (V tuşu ya da mini haritanın altındaki düğme):** Açtığın yerin çevresindeki alanda karakterin canavarlara kendiliğinden **normal saldırı** yapar; yetenek kullanmaz. Alan yerde yeşil bir halkayla görünür. Alanın dışına çıkan canavarları kovalamaz, uzaklaşırsa merkeze döner.
 - **Günde 5 saat:** Kalan süre düğmede yazar ("4 sa 12 dk kaldı"). Süreyi sunucu tutar, ertesi gün yenilenir.
 - Kendin yürürsen (WASD / tıklama), V'ye basarsan, ölürsen, harita değiştirirsen ya da süre biterse kapanır. Köyde açılmaz. İksir tuşları (6, 7) açıkken de çalışır.
 - GM: `/otoav sifirla` günlük süreyi sıfırlar.

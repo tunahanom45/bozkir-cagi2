@@ -1,7 +1,7 @@
 {
-  "version": "0.21.0",
-  "pck": "oyun_0.21.0.pck",
-  "sha256": "3e3752c0a6726ed93a20cd6bdb0f1b6d177bd0276a56631b7053c609bbdfd1a4",
+  "version": "0.21.1",
+  "pck": "oyun_0.21.1.pck",
+  "sha256": "05ff0ef2d4b19a169139ee2ebeac4ab1810c38e06d03c8ecfc817d64e9411642",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Oto Av (V tuşu ya da mini haritanın altındaki düğme):** Açtığın yerin çevresindeki 20 metrelik alanda karakterin canavarlara kendiliğinden **normal saldırı** yapar; yetenek kullanmaz. Alan yerde yeşil bir halkayla görünür. Alanın dışına çıkan canavarları kovalamaz, uzaklaşırsa merkeze döner.\n- **Günde 5 saat:** Kalan süre düğmede yazar (\"4 sa 12 dk kaldı\"). Süreyi sunucu tutar, ertesi gün yenilenir.\n- Kendin yürürsen (WASD / tıklama), V'ye basarsan, ölürsen, harita değiştirirsen ya da süre biterse kapanır. Köyde açılmaz. İksir tuşları (6, 7) açıkken de çalışır.\n- GM: `/otoav sifirla` günlük süreyi sıfırlar."
+  "notes": "- Oto av alanı artık sabit 20 m değil, **sınıfının saldırı mesafesi + 2 m**: Savaşçı 5 m, Büyücü ve Şifacı 14 m, Okçu 16 m. Karakter yerinden pek ayrılmadan yakınına gelen canavarlara saldırır; yerdeki halka da bu boyutta çizilir."
 }
