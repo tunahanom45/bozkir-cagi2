@@ -1,5 +1,9 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.21.2 — Saldırı menzilleri yarıya indi
+- Normal saldırı menzilleri yarı yarıya düşürüldü: Savaşçı 3 → 1,5 m, Okçu 14 → 7 m, Büyücü ve Şifacı 12 → 6 m. Artık hedefe daha çok yaklaşman gerekir.
+- Oto av alanı da buna göre küçüldü (menzil + 2 m): Savaşçı 3,5 m, Okçu 9 m, Büyücü ve Şifacı 8 m.
+
 ## v0.21.1 — Oto Av alanı küçültüldü
 - Oto av alanı artık sabit 20 m değil, **sınıfının saldırı mesafesi + 2 m**: Savaşçı 5 m, Büyücü ve Şifacı 14 m, Okçu 16 m. Karakter yerinden pek ayrılmadan yakınına gelen canavarlara saldırır; yerdeki halka da bu boyutta çizilir.
 

@@ -1,7 +1,7 @@
 {
-  "version": "0.21.1",
-  "pck": "oyun_0.21.1.pck",
-  "sha256": "05ff0ef2d4b19a169139ee2ebeac4ab1810c38e06d03c8ecfc817d64e9411642",
+  "version": "0.21.2",
+  "pck": "oyun_0.21.2.pck",
+  "sha256": "033ae7e165473ff81d0d4d3242ec2921013ffa1cc9d81dbc751c611ed33843c6",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- Oto av alanı artık sabit 20 m değil, **sınıfının saldırı mesafesi + 2 m**: Savaşçı 5 m, Büyücü ve Şifacı 14 m, Okçu 16 m. Karakter yerinden pek ayrılmadan yakınına gelen canavarlara saldırır; yerdeki halka da bu boyutta çizilir."
+  "notes": "- Normal saldırı menzilleri yarı yarıya düşürüldü: Savaşçı 3 → 1,5 m, Okçu 14 → 7 m, Büyücü ve Şifacı 12 → 6 m. Artık hedefe daha çok yaklaşman gerekir.\n- Oto av alanı da buna göre küçüldü (menzil + 2 m): Savaşçı 3,5 m, Okçu 9 m, Büyücü ve Şifacı 8 m."
 }
