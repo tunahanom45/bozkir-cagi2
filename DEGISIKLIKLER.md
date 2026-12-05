@@ -1,5 +1,11 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.18.0 — Etkinlikler, Sıralama, Takas ve Silah Evrimi
+- **Etkinlikler:** Her akşam 20:00–21:00 arası **2 kat tecrübe**, 21:00–22:00 arası **2 kat ganimet** (sunucu saatine göre). Etkinlik başlayınca sohbette duyurulur, sol üstte kalan süre görünür. GM `/etkinlik tp 2 60`, `/etkinlik dusme 2 30`, `/etkinlik bitir` ile elle başlatıp bitirebilir (sunucu penceresinde de `etkinlik ...` çalışır).
+- **Sıralama (O tuşu):** Seviye, öldürme ve altına göre ilk 10 oyuncu. Kendi adın sarı görünür. Her oyuncunun canavar öldürme sayısı artık tutuluyor.
+- **Takas:** Sohbete `/takas <oyuncu adı>` yaz. Karşı taraf kabul edince takas penceresi açılır: çantadan en fazla 6 eşya ve altın koy, iki taraf da **Kilitle**, sonra **Onayla**. Bir şey değişirse kilitler açılır. Uzaklaşınca, ölünce ya da harita değişince takas iptal olur. Sunucu her şeyi son anda tekrar kontrol eder; eşya kopyalanamaz.
+- **Silah Evrimi:** Kuşandığın silah, kestiğin her canavarı sayar (seviyene yakın canavarlar sayılır). 300 öldürmede **Evrim I** (+%8 saldırı), 1500'de **Evrim II** (+%16), 4000'de **Evrim III** (+%28). Silah altın, mavi ve mor renkte parlar; diğer oyuncular da görür. Silahın bilgisinde kaç öldürme kaldığı yazar. GM testi için `/evrim 0-3`.
+
 ## v0.17.0 — Kayıt Ol ve Şifremi Unuttum
 - **Kayıt Ol:** Giriş ekranında yeni **Kayıt Ol** düğmesi. Hesap adı, e-posta ve şifre (en az 6 karakter) yazıp hesap açılır. Artık ilk girişte hesap kendiliğinden açılmaz; önce kayıt olmak gerekir. Eski hesaplar aynen çalışır.
 - **Şifremi Unuttum:** Hesap adını ya da e-postanı yaz, e-postana 6 haneli kod gelir. Kodu ve yeni şifreni yazınca şifren değişir (kod 15 dakika geçerli). Bunun çalışması için sunucuyu açan kişinin sunucu penceresinde bir kez `eposta <gmail adresi> <Google uygulama şifresi>` ayarını yapması gerekir. E-postası olmayan eski hesapların şifresini sunucu sahibi `sifre` komutuyla değiştirir.
