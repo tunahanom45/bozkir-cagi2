@@ -1,7 +1,7 @@
 {
-  "version": "0.19.0",
-  "pck": "oyun_0.19.0.pck",
-  "sha256": "88c7bd04242dccbee6336b9fde2f829d7ad3ad4006b731442a4806bd99d1687d",
+  "version": "0.20.0",
+  "pck": "oyun_0.20.0.pck",
+  "sha256": "1b9b345b4a0d6fdbb496e0b6f0ce59f09efd0680c7c3ace1703fabce323b1c2f",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Kor Ocağı penceresi:** Demirci'de E'ye basınca yeni bir pencere açılır. Solda kuşandığın ve çantandaki eşyalar (+ seviyeleriyle), sağda seçtiğin eşya: büyük başarı yüzdesi, statın kaçtan kaça çıkacağı, gereken Kor Taşı ve altın. **Bas** düğmesiyle artı basılır; pencere kapanmaz, art arda basabilirsin. Başarıda yeşil parıltı, başarısızlıkta kırmızı sarsıntı.\n- **Koruma Mührü (yeni eşya):** Kor Ocağı'nda \"Koruma Mührü kullan\" işaretlenirse başarısız olunca eşyanın seviyesi düşmez. Her denemede bir mühür harcanır. Tüccar'da 600 altına satılır; canavarlardan nadiren, boss'lardan sık düşer.\n- **Yeni eşya resimleri:** Bütün eşyaların resimleri yeniden çizildi: daha net ışık ve gölge. Başlıklar artık kürk miğfer, Kor Taşı parlayan bir kristal, petlerin kendi resimleri var. Tüccar listesinde ve \"Aldın:\" yazılarında da eşya resmi görünür.\n- Takas penceresi artık sohbet kutusunun üstüne binmiyor."
+  "notes": "- **Tüccar Ayaz ve Otacı Ana'nın dükkânı yenilendi:** Eşyalar artık büyük resimli kutular halinde, altında adı ve fiyatı. Altının yetmiyorsa fiyat kırmızı görünür.\n- **Detay paneli:** Eşyaya tıklayınca sağda statları, sınıfı, seviye şartı ve açıklaması çıkar. Silah ve zırhlarda kuşandığın eşyayla karşılaştırma yapılır (örneğin \"Saldırı +8 (şu an +5)\").\n- **Adet seçimi:** İksir ve taşlarda −, + ve x10 düğmeleriyle adet seçip toplu alabilirsin.\n- **Sat sekmesi:** Çantandaki eşyalar resimleriyle listelenir; tıklayıp satış fiyatını görür, tek tuşla satarsın (Tüccar Ayaz'da)."
 }

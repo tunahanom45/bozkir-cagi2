@@ -1,5 +1,11 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.20.0 — Yeni Dükkân Penceresi
+- **Tüccar Ayaz ve Otacı Ana'nın dükkânı yenilendi:** Eşyalar artık büyük resimli kutular halinde, altında adı ve fiyatı. Altının yetmiyorsa fiyat kırmızı görünür.
+- **Detay paneli:** Eşyaya tıklayınca sağda statları, sınıfı, seviye şartı ve açıklaması çıkar. Silah ve zırhlarda kuşandığın eşyayla karşılaştırma yapılır (örneğin "Saldırı +8 (şu an +5)").
+- **Adet seçimi:** İksir ve taşlarda −, + ve x10 düğmeleriyle adet seçip toplu alabilirsin.
+- **Sat sekmesi:** Çantandaki eşyalar resimleriyle listelenir; tıklayıp satış fiyatını görür, tek tuşla satarsın (Tüccar Ayaz'da).
+
 ## v0.19.0 — Yeni Kor Ocağı ve Yeni Eşya Resimleri
 - **Kor Ocağı penceresi:** Demirci'de E'ye basınca yeni bir pencere açılır. Solda kuşandığın ve çantandaki eşyalar (+ seviyeleriyle), sağda seçtiğin eşya: büyük başarı yüzdesi, statın kaçtan kaça çıkacağı, gereken Kor Taşı ve altın. **Bas** düğmesiyle artı basılır; pencere kapanmaz, art arda basabilirsin. Başarıda yeşil parıltı, başarısızlıkta kırmızı sarsıntı.
 - **Koruma Mührü (yeni eşya):** Kor Ocağı'nda "Koruma Mührü kullan" işaretlenirse başarısız olunca eşyanın seviyesi düşmez. Her denemede bir mühür harcanır. Tüccar'da 600 altına satılır; canavarlardan nadiren, boss'lardan sık düşer.
