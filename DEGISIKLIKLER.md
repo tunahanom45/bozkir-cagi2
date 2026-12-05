@@ -1,5 +1,8 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.21.3 — Savaşçı menzili geri alındı
+- Savaşçının normal saldırı menzili eski haline döndü (3 m), oto av alanı 5 m. Okçu (7 m), Büyücü ve Şifacı (6 m) yarıya inmiş menzilleriyle kalıyor.
+
 ## v0.21.2 — Saldırı menzilleri yarıya indi
 - Normal saldırı menzilleri yarı yarıya düşürüldü: Savaşçı 3 → 1,5 m, Okçu 14 → 7 m, Büyücü ve Şifacı 12 → 6 m. Artık hedefe daha çok yaklaşman gerekir.
 - Oto av alanı da buna göre küçüldü (menzil + 2 m): Savaşçı 3,5 m, Okçu 9 m, Büyücü ve Şifacı 8 m.
