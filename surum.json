@@ -1,7 +1,7 @@
 {
-  "version": "0.22.0",
-  "pck": "oyun_0.22.0.pck",
-  "sha256": "22f70463bb375dfd46b68a8083342b9ccad13f62761b908b75cac4622ed6ad6b",
+  "version": "0.23.0",
+  "pck": "oyun_0.23.0.pck",
+  "sha256": "e2410c6198ce445ad62bde1fe051f9d09e6016b801b8e2ed7f171b7e451a2664",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **5 yeni Çiy:** Kırmızı Çiy (+%15 saldırı), Mavi Çiy (+%15 savunma), Yeşil Çiy (+%15 hareket hızı), Mor Çiy (+%8 kritik şansı), Ak Çiy (+%10 azami can). Her biri **30 dakika** sürer.\n- Çantada sağ tıkla içilir. Farklı renkler birlikte etki eder; aynı rengi tekrar içersen süresi yenilenir (üst üste binmez). Ölünce kaybolmaz, oyundan çıkıp girince kalan süresi korunur.\n- Etkin çiyler sol üstte, karakter panelinin altında simge ve kalan süreyle görünür; üzerine gelince ne verdiği yazar.\n- Otacı Ana'da satılır (150–250 altın); canavarlardan nadiren, boss'lardan sık düşer.\n- GM: `/ciy` her renkten bir tane verir."
+  "notes": "- **Efsun:** Düşen silah ve zırhlarda artık rastgele efsun satırları var (sıradan 0–1, nadir 1–2, destansı 2–3, efsanevi 3–4; en fazla 5). Efsun türleri: Saldırı, Savunma, Can, Mana, Kritik şansı, Saldırı hızı, Canavarlara karşı güç, Hareket hızı, Can çalma. Eşya bilgisinde açık mavi renkte görünür.\n- **Demirci'de \"Efsun\" sekmesi:** Kor Ocağı penceresinin üstünde **Artı Bas | Efsun** düğmeleri. Efsun sekmesinde eşyanı seç:\n  - **Efsun Taşı:** eşyanın bütün efsunlarını yeniden belirler (satır sayısı aynı kalır).\n  - **Ek Efsun Taşı:** yeni bir efsun satırı ekler; satır arttıkça şans düşer (%100, %100, %80, %60, %40). Başarısız olursa taş gider.\n- Efsun taşları canavarlardan nadiren, boss'lardan sık düşer.\n- GM: `/efsun <yuva>` eşyaya rastgele efsun verir, `/efsun tas 10` taş verir."
 }

@@ -1,5 +1,13 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.23.0 — Efsun
+- **Efsun:** Düşen silah ve zırhlarda artık rastgele efsun satırları var (sıradan 0–1, nadir 1–2, destansı 2–3, efsanevi 3–4; en fazla 5). Efsun türleri: Saldırı, Savunma, Can, Mana, Kritik şansı, Saldırı hızı, Canavarlara karşı güç, Hareket hızı, Can çalma. Eşya bilgisinde açık mavi renkte görünür.
+- **Demirci'de "Efsun" sekmesi:** Kor Ocağı penceresinin üstünde **Artı Bas | Efsun** düğmeleri. Efsun sekmesinde eşyanı seç:
+  - **Efsun Taşı:** eşyanın bütün efsunlarını yeniden belirler (satır sayısı aynı kalır).
+  - **Ek Efsun Taşı:** yeni bir efsun satırı ekler; satır arttıkça şans düşer (%100, %100, %80, %60, %40). Başarısız olursa taş gider.
+- Efsun taşları canavarlardan nadiren, boss'lardan sık düşer.
+- GM: `/efsun <yuva>` eşyaya rastgele efsun verir, `/efsun tas 10` taş verir.
+
 ## v0.22.0 — Çiy (güçlendirme iksirleri)
 - **5 yeni Çiy:** Kırmızı Çiy (+%15 saldırı), Mavi Çiy (+%15 savunma), Yeşil Çiy (+%15 hareket hızı), Mor Çiy (+%8 kritik şansı), Ak Çiy (+%10 azami can). Her biri **30 dakika** sürer.
 - Çantada sağ tıkla içilir. Farklı renkler birlikte etki eder; aynı rengi tekrar içersen süresi yenilenir (üst üste binmez). Ölünce kaybolmaz, oyundan çıkıp girince kalan süresi korunur.
