@@ -1,7 +1,7 @@
 {
-  "version": "0.24.0",
-  "pck": "oyun_0.24.0.pck",
-  "sha256": "735453dcded17b0e8c137389701a678e01ce0c7ebc00b63a1f81a4d8ddff0e5d",
+  "version": "0.25.0",
+  "pck": "oyun_0.25.0.pck",
+  "sha256": "c15c05c07ef3739c7f4df629e798280f8a32fd19ba160aa84878419b967a9456",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Bosslar paneli (N tuşu):** Kara Han, Gölge Kağan, Erlik Beyi ve Ak Ejder; seviyeleri, yerleri ve durumları. Hayattaysa yeşil \"Hayatta\", öldüyse turuncu geri sayım (doğmasına kalan süre).\n- **Haritada taç işareti:** Mini haritada ve büyük haritada (M) her bossun doğduğu yer taçla gösterilir; hayattaysa altın, ölüyse gri.\n- **Duyurular:** Boss doğmadan 1 dakika önce, doğunca ve kesilince herkese sohbetten duyurulur (\"Kara Han'ı X ve ekibi devirdi!\").\n- **Dünya Bossu — Ak Ejder (Sv 15):** Her gün **19:30** ve **22:30**'da Bozkır'ın doğusunda (Açık Bozkır) doğar; 5 dakika ve 1 dakika önce duyurulur. Çok yüksek canı var, haritadaki oyuncu sayısı arttıkça canı da artar. Her üç saldırısından biri yeri sarsar (geniş alan hasarı). 30 dakikada kesilemezse çekip gider.\n- **Katkı sıralaması:** Ak Ejder'in yakınındayken ekranda kimin yüzde kaç hasar verdiği görünür.\n- **Ödüller (hasara göre, en az %1 vuran herkese):** Tecrübe ve altın katkı payına göre. 1.'ye nadir ya da daha iyi bir sınıf eşyası + 3 Koruma Mührü + 3 Kor Taşı; 2. ve 3.'ye 2 Koruma Mührü + 2 Kor Taşı; diğerlerine Kor Taşı şansı + 2 Büyük Can İksiri. Çanta doluysa ödül sandık olarak yere düşer. İlk üç sohbette duyurulur.\n- GM: `/dunyaboss` Ak Ejder'i hemen doğurur, `/dunyaboss bitir` kaldırır (sunucu penceresinde `dunyaboss` da çalışır)."
+  "notes": "- **Bilgin Aybars (köyde, yeni NPC):** E ile konuşunca **Araştırma** penceresi açılır. Senden canavarlardan düşen malzemeleri ister; her araştırma tamamlanınca **kalıcı bir bonus** seçersin: **Saldırı**, **Savunma** ya da **Can**.\n- 5 araştırma: Sv 5 Kırık Kemik (10), Sv 10 Ruh Tozu (10), Sv 15 Gölge Bezi (15), Sv 22 Ayaz Kristali (15), Sv 25 Kadim Yadigâr (20). Bonuslar adım adım büyür (ilk adım: Saldırı +5 / Savunma +4 / Can +100; son adım: +25 / +20 / +600).\n- Parçalar tek tek teslim edilir: her deneme **%60** başarılı, başarısızlıkta parça yok olur. Her denemeden sonra **5 dakika** beklenir (pencerede geri sayım).\n- **Kadim Yadigâr** yeni bir eşya: yalnızca 5. araştırma etkinken Kuzey Diyarı canavarlarından düşer.\n- Toplam araştırma bonusların karakter panelinde (I) ve görev takip listesinde (L) görünür."
 }

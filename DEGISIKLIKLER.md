@@ -1,5 +1,12 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.25.0 — Araştırma Görevleri
+- **Bilgin Aybars (köyde, yeni NPC):** E ile konuşunca **Araştırma** penceresi açılır. Senden canavarlardan düşen malzemeleri ister; her araştırma tamamlanınca **kalıcı bir bonus** seçersin: **Saldırı**, **Savunma** ya da **Can**.
+- 5 araştırma: Sv 5 Kırık Kemik (10), Sv 10 Ruh Tozu (10), Sv 15 Gölge Bezi (15), Sv 22 Ayaz Kristali (15), Sv 25 Kadim Yadigâr (20). Bonuslar adım adım büyür (ilk adım: Saldırı +5 / Savunma +4 / Can +100; son adım: +25 / +20 / +600).
+- Parçalar tek tek teslim edilir: her deneme **%60** başarılı, başarısızlıkta parça yok olur. Her denemeden sonra **5 dakika** beklenir (pencerede geri sayım).
+- **Kadim Yadigâr** yeni bir eşya: yalnızca 5. araştırma etkinken Kuzey Diyarı canavarlarından düşer.
+- Toplam araştırma bonusların karakter panelinde (I) ve görev takip listesinde (L) görünür.
+
 ## v0.24.0 — Boss Takvimi ve Dünya Bossu
 - **Bosslar paneli (N tuşu):** Kara Han, Gölge Kağan, Erlik Beyi ve Ak Ejder; seviyeleri, yerleri ve durumları. Hayattaysa yeşil "Hayatta", öldüyse turuncu geri sayım (doğmasına kalan süre).
 - **Haritada taç işareti:** Mini haritada ve büyük haritada (M) her bossun doğduğu yer taçla gösterilir; hayattaysa altın, ölüyse gri.
