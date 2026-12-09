@@ -1,5 +1,14 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.24.0 — Boss Takvimi ve Dünya Bossu
+- **Bosslar paneli (N tuşu):** Kara Han, Gölge Kağan, Erlik Beyi ve Ak Ejder; seviyeleri, yerleri ve durumları. Hayattaysa yeşil "Hayatta", öldüyse turuncu geri sayım (doğmasına kalan süre).
+- **Haritada taç işareti:** Mini haritada ve büyük haritada (M) her bossun doğduğu yer taçla gösterilir; hayattaysa altın, ölüyse gri.
+- **Duyurular:** Boss doğmadan 1 dakika önce, doğunca ve kesilince herkese sohbetten duyurulur ("Kara Han'ı X ve ekibi devirdi!").
+- **Dünya Bossu — Ak Ejder (Sv 15):** Her gün **19:30** ve **22:30**'da Bozkır'ın doğusunda (Açık Bozkır) doğar; 5 dakika ve 1 dakika önce duyurulur. Çok yüksek canı var, haritadaki oyuncu sayısı arttıkça canı da artar. Her üç saldırısından biri yeri sarsar (geniş alan hasarı). 30 dakikada kesilemezse çekip gider.
+- **Katkı sıralaması:** Ak Ejder'in yakınındayken ekranda kimin yüzde kaç hasar verdiği görünür.
+- **Ödüller (hasara göre, en az %1 vuran herkese):** Tecrübe ve altın katkı payına göre. 1.'ye nadir ya da daha iyi bir sınıf eşyası + 3 Koruma Mührü + 3 Kor Taşı; 2. ve 3.'ye 2 Koruma Mührü + 2 Kor Taşı; diğerlerine Kor Taşı şansı + 2 Büyük Can İksiri. Çanta doluysa ödül sandık olarak yere düşer. İlk üç sohbette duyurulur.
+- GM: `/dunyaboss` Ak Ejder'i hemen doğurur, `/dunyaboss bitir` kaldırır (sunucu penceresinde `dunyaboss` da çalışır).
+
 ## v0.23.0 — Efsun
 - **Efsun:** Düşen silah ve zırhlarda artık rastgele efsun satırları var (sıradan 0–1, nadir 1–2, destansı 2–3, efsanevi 3–4; en fazla 5). Efsun türleri: Saldırı, Savunma, Can, Mana, Kritik şansı, Saldırı hızı, Canavarlara karşı güç, Hareket hızı, Can çalma. Eşya bilgisinde açık mavi renkte görünür.
 - **Demirci'de "Efsun" sekmesi:** Kor Ocağı penceresinin üstünde **Artı Bas | Efsun** düğmeleri. Efsun sekmesinde eşyanı seç:

@@ -1,7 +1,7 @@
 {
-  "version": "0.23.0",
-  "pck": "oyun_0.23.0.pck",
-  "sha256": "e2410c6198ce445ad62bde1fe051f9d09e6016b801b8e2ed7f171b7e451a2664",
+  "version": "0.24.0",
+  "pck": "oyun_0.24.0.pck",
+  "sha256": "735453dcded17b0e8c137389701a678e01ce0c7ebc00b63a1f81a4d8ddff0e5d",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Efsun:** Düşen silah ve zırhlarda artık rastgele efsun satırları var (sıradan 0–1, nadir 1–2, destansı 2–3, efsanevi 3–4; en fazla 5). Efsun türleri: Saldırı, Savunma, Can, Mana, Kritik şansı, Saldırı hızı, Canavarlara karşı güç, Hareket hızı, Can çalma. Eşya bilgisinde açık mavi renkte görünür.\n- **Demirci'de \"Efsun\" sekmesi:** Kor Ocağı penceresinin üstünde **Artı Bas | Efsun** düğmeleri. Efsun sekmesinde eşyanı seç:\n  - **Efsun Taşı:** eşyanın bütün efsunlarını yeniden belirler (satır sayısı aynı kalır).\n  - **Ek Efsun Taşı:** yeni bir efsun satırı ekler; satır arttıkça şans düşer (%100, %100, %80, %60, %40). Başarısız olursa taş gider.\n- Efsun taşları canavarlardan nadiren, boss'lardan sık düşer.\n- GM: `/efsun <yuva>` eşyaya rastgele efsun verir, `/efsun tas 10` taş verir."
+  "notes": "- **Bosslar paneli (N tuşu):** Kara Han, Gölge Kağan, Erlik Beyi ve Ak Ejder; seviyeleri, yerleri ve durumları. Hayattaysa yeşil \"Hayatta\", öldüyse turuncu geri sayım (doğmasına kalan süre).\n- **Haritada taç işareti:** Mini haritada ve büyük haritada (M) her bossun doğduğu yer taçla gösterilir; hayattaysa altın, ölüyse gri.\n- **Duyurular:** Boss doğmadan 1 dakika önce, doğunca ve kesilince herkese sohbetten duyurulur (\"Kara Han'ı X ve ekibi devirdi!\").\n- **Dünya Bossu — Ak Ejder (Sv 15):** Her gün **19:30** ve **22:30**'da Bozkır'ın doğusunda (Açık Bozkır) doğar; 5 dakika ve 1 dakika önce duyurulur. Çok yüksek canı var, haritadaki oyuncu sayısı arttıkça canı da artar. Her üç saldırısından biri yeri sarsar (geniş alan hasarı). 30 dakikada kesilemezse çekip gider.\n- **Katkı sıralaması:** Ak Ejder'in yakınındayken ekranda kimin yüzde kaç hasar verdiği görünür.\n- **Ödüller (hasara göre, en az %1 vuran herkese):** Tecrübe ve altın katkı payına göre. 1.'ye nadir ya da daha iyi bir sınıf eşyası + 3 Koruma Mührü + 3 Kor Taşı; 2. ve 3.'ye 2 Koruma Mührü + 2 Kor Taşı; diğerlerine Kor Taşı şansı + 2 Büyük Can İksiri. Çanta doluysa ödül sandık olarak yere düşer. İlk üç sohbette duyurulur.\n- GM: `/dunyaboss` Ak Ejder'i hemen doğurur, `/dunyaboss bitir` kaldırır (sunucu penceresinde `dunyaboss` da çalışır)."
 }
