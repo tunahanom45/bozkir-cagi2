@@ -1,5 +1,12 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.22.0 — Çiy (güçlendirme iksirleri)
+- **5 yeni Çiy:** Kırmızı Çiy (+%15 saldırı), Mavi Çiy (+%15 savunma), Yeşil Çiy (+%15 hareket hızı), Mor Çiy (+%8 kritik şansı), Ak Çiy (+%10 azami can). Her biri **30 dakika** sürer.
+- Çantada sağ tıkla içilir. Farklı renkler birlikte etki eder; aynı rengi tekrar içersen süresi yenilenir (üst üste binmez). Ölünce kaybolmaz, oyundan çıkıp girince kalan süresi korunur.
+- Etkin çiyler sol üstte, karakter panelinin altında simge ve kalan süreyle görünür; üzerine gelince ne verdiği yazar.
+- Otacı Ana'da satılır (150–250 altın); canavarlardan nadiren, boss'lardan sık düşer.
+- GM: `/ciy` her renkten bir tane verir.
+
 ## v0.21.3 — Savaşçı menzili geri alındı
 - Savaşçının normal saldırı menzili eski haline döndü (3 m), oto av alanı 5 m. Okçu (7 m), Büyücü ve Şifacı (6 m) yarıya inmiş menzilleriyle kalıyor.
 
