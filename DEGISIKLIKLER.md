@@ -1,5 +1,12 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.26.0 — Balıkçılık
+- **Göl ve Balıkçı Oruç:** Köyün kuzeybatısında, iskeleli bir göl. Balıkçı Oruç'tan **Olta** (25 altın) ve **Yem** (2 altın) alınır; tuttuğun balıkları ve incileri ona satabilirsin.
+- **Balık tutma (F tuşu):** Göl kıyısında, çantanda olta ve yem varken F'ye bas: olta atılır (her atış 1 yem). Birkaç saniye sonra "**Vurdu! [F] çek!**" çıkar; o anda F'ye basarsan balığı yakalarsın. Erken ya da geç çekersen balık kaçar.
+- **Yakalananlar:** Sazan, Alabalık, Turna Balığı, nadiren **Altın Balık** ve **İnci**, çok nadiren küçük bir hazine sandığı (altın ya da Kor Taşı).
+- **Pişirme:** Oruç'un yanındayken balığa sağ tıkla → **Balık Kızartması**. Yiyince can verir ve 10 dakika azami canı %5 artırır.
+- **Balıkçılık seviyesi:** Tuttukça artar ve nadir balık şansını biraz yükseltir.
+
 ## v0.25.0 — Araştırma Görevleri
 - **Bilgin Aybars (köyde, yeni NPC):** E ile konuşunca **Araştırma** penceresi açılır. Senden canavarlardan düşen malzemeleri ister; her araştırma tamamlanınca **kalıcı bir bonus** seçersin: **Saldırı**, **Savunma** ya da **Can**.
 - 5 araştırma: Sv 5 Kırık Kemik (10), Sv 10 Ruh Tozu (10), Sv 15 Gölge Bezi (15), Sv 22 Ayaz Kristali (15), Sv 25 Kadim Yadigâr (20). Bonuslar adım adım büyür (ilk adım: Saldırı +5 / Savunma +4 / Can +100; son adım: +25 / +20 / +600).

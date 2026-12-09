@@ -1,7 +1,7 @@
 {
-  "version": "0.25.0",
-  "pck": "oyun_0.25.0.pck",
-  "sha256": "c15c05c07ef3739c7f4df629e798280f8a32fd19ba160aa84878419b967a9456",
+  "version": "0.26.0",
+  "pck": "oyun_0.26.0.pck",
+  "sha256": "2ca663908827c15f8c2d7f62ab92b9d7a58795a9dc43ab4a9a116a232f9abab8",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Bilgin Aybars (köyde, yeni NPC):** E ile konuşunca **Araştırma** penceresi açılır. Senden canavarlardan düşen malzemeleri ister; her araştırma tamamlanınca **kalıcı bir bonus** seçersin: **Saldırı**, **Savunma** ya da **Can**.\n- 5 araştırma: Sv 5 Kırık Kemik (10), Sv 10 Ruh Tozu (10), Sv 15 Gölge Bezi (15), Sv 22 Ayaz Kristali (15), Sv 25 Kadim Yadigâr (20). Bonuslar adım adım büyür (ilk adım: Saldırı +5 / Savunma +4 / Can +100; son adım: +25 / +20 / +600).\n- Parçalar tek tek teslim edilir: her deneme **%60** başarılı, başarısızlıkta parça yok olur. Her denemeden sonra **5 dakika** beklenir (pencerede geri sayım).\n- **Kadim Yadigâr** yeni bir eşya: yalnızca 5. araştırma etkinken Kuzey Diyarı canavarlarından düşer.\n- Toplam araştırma bonusların karakter panelinde (I) ve görev takip listesinde (L) görünür."
+  "notes": "- **Göl ve Balıkçı Oruç:** Köyün kuzeybatısında, iskeleli bir göl. Balıkçı Oruç'tan **Olta** (25 altın) ve **Yem** (2 altın) alınır; tuttuğun balıkları ve incileri ona satabilirsin.\n- **Balık tutma (F tuşu):** Göl kıyısında, çantanda olta ve yem varken F'ye bas: olta atılır (her atış 1 yem). Birkaç saniye sonra \"**Vurdu! [F] çek!**\" çıkar; o anda F'ye basarsan balığı yakalarsın. Erken ya da geç çekersen balık kaçar.\n- **Yakalananlar:** Sazan, Alabalık, Turna Balığı, nadiren **Altın Balık** ve **İnci**, çok nadiren küçük bir hazine sandığı (altın ya da Kor Taşı).\n- **Pişirme:** Oruç'un yanındayken balığa sağ tıkla → **Balık Kızartması**. Yiyince can verir ve 10 dakika azami canı %5 artırır.\n- **Balıkçılık seviyesi:** Tuttukça artar ve nadir balık şansını biraz yükseltir."
 }
