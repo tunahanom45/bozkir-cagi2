@@ -1,5 +1,13 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.45.0
+- **Açık PvP:** Gölge Diyarı ve Kuzey Diyarı artık PvP bölgesi (harita ortasındaki kamplar hariç). Bozkır, köy ve zindanlar güvenli. Bölgeye girince uyarı çıkar, mini haritanın altında kırmızı "PvP Bölgesi" yazar.
+- Oyuncuya saldırmak için **Ctrl + sol tık** (düz tıklama oyuncuya saldırmaz); sonra R otomatik saldırı, yetenekler hedefe gider, ESC bırakır. Oto av oyunculara asla saldırmaz.
+- Koruma: Sv 15 altı oyuncular saldıramaz ve saldırılamaz; parti üyeleri birbirine vuramaz; yeniden doğunca 5 sn koruma; güvenli bölgeye kaçan saldırılamaz. PvP'de hasar %60'tır.
+- **Savaş Puanı:** Öldüren +5, ölen −3. Aynı kişiyi 10 dk içinde tekrar öldürmek ya da 10+ seviye küçüğü öldürmek puan vermez. 3/5/10 öldürme serisi duyurulur, seriyi bitiren +5 ek puan alır. Ölünce eşya ya da altın kaybı yok.
+- Sıralama (O) penceresinde yeni **Savaş Puanı** sekmesi; karakter penceresinde puanın ve serin.
+- Töz Ağacı ve beceri kademeleri PvP ve düelloda da çalışır. Düelloda zamana yayılan hasar artık saniye saniye işler.
+
 ## v0.44.0
 - **Beceri Kademeleri:** En yüksek seviyeye (15) ulaşan yetenek Nadir → Destansı → Efsanevi kademeye yükseltilebilir. Her kademe etkiyi %12 artırır, bekleme süresini %5 kısaltır. Gerekenler: Beceri Kitabı + altın (başarı %100 / %70 / %40; başarısızlıkta kitap yanar). Kitaplar boss'lardan, Dünya Bossu'ndan, Kadim Sandık'tan ve Bilge Ata'dan.
 - **Pet Seviyesi ve Besleme:** Petler Sv 1-10 arası gelişir; toplama menzili ve hızı artar, Sv 5'te +%3 altın, Sv 10'da +%5 altın ve +%2 TP. Tokluk zamanla azalır, aç pet ganimet toplamaz. Pet Yemi Tüccar'da ve Zanaat'ta (U).

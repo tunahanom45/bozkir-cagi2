@@ -1,7 +1,7 @@
 {
-  "version": "0.44.0",
-  "pck": "oyun_0.44.0.pck",
-  "sha256": "cbe8304f875933c1b2f2b58818ac72abf205dcd852693e245bf768121200264a",
+  "version": "0.45.0",
+  "pck": "oyun_0.45.0.pck",
+  "sha256": "df6b55d7a3f21c5393af210534ec1652519a3f44f50fc99bb18f2ed7316bb9c7",
   "varlik": 8,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Beceri Kademeleri:** En yüksek seviyeye (15) ulaşan yetenek Nadir → Destansı → Efsanevi kademeye yükseltilebilir. Her kademe etkiyi %12 artırır, bekleme süresini %5 kısaltır. Gerekenler: Beceri Kitabı + altın (başarı %100 / %70 / %40; başarısızlıkta kitap yanar). Kitaplar boss'lardan, Dünya Bossu'ndan, Kadim Sandık'tan ve Bilge Ata'dan.\n- **Pet Seviyesi ve Besleme:** Petler Sv 1-10 arası gelişir; toplama menzili ve hızı artar, Sv 5'te +%3 altın, Sv 10'da +%5 altın ve +%2 TP. Tokluk zamanla azalır, aç pet ganimet toplamaz. Pet Yemi Tüccar'da ve Zanaat'ta (U).\n- **Silah Halesi:** +7 silah mavi, +8 mor, daha yükseği altın rengi parıldar; herkes görür, karakter seçim ekranında da.\n- **Ekipman Seti:** Envanterde Set 1 / Set 2 — sağ tık (veya uzun bas) kaydeder, sol tık tek seferde giyer. Savaşta değiştirilemez.\n- **Göreve Yürü:** Görev listesindeki göreve tıkla (ya da görev penceresinde \"Hedefe Yürü\") — karakter hedef NPC'ye ya da canavar bölgesine kendisi yürür, gerekirse kapıdan geçer. Hareket edince iptal olur."
+  "notes": "- **Açık PvP:** Gölge Diyarı ve Kuzey Diyarı artık PvP bölgesi (harita ortasındaki kamplar hariç). Bozkır, köy ve zindanlar güvenli. Bölgeye girince uyarı çıkar, mini haritanın altında kırmızı \"PvP Bölgesi\" yazar.\n- Oyuncuya saldırmak için **Ctrl + sol tık** (düz tıklama oyuncuya saldırmaz); sonra R otomatik saldırı, yetenekler hedefe gider, ESC bırakır. Oto av oyunculara asla saldırmaz.\n- Koruma: Sv 15 altı oyuncular saldıramaz ve saldırılamaz; parti üyeleri birbirine vuramaz; yeniden doğunca 5 sn koruma; güvenli bölgeye kaçan saldırılamaz. PvP'de hasar %60'tır.\n- **Savaş Puanı:** Öldüren +5, ölen −3. Aynı kişiyi 10 dk içinde tekrar öldürmek ya da 10+ seviye küçüğü öldürmek puan vermez. 3/5/10 öldürme serisi duyurulur, seriyi bitiren +5 ek puan alır. Ölünce eşya ya da altın kaybı yok.\n- Sıralama (O) penceresinde yeni **Savaş Puanı** sekmesi; karakter penceresinde puanın ve serin.\n- Töz Ağacı ve beceri kademeleri PvP ve düelloda da çalışır. Düelloda zamana yayılan hasar artık saniye saniye işler."
 }
