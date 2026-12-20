@@ -1,5 +1,9 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.39.1
+- **Görüntü kalitesi düzeltildi:** karakter, dünya ve at dokuları uzaktan bakınca "piksel piksel" / karıncalı görünüyordu. Tüm 3D dokular artık mipmap'li; uzaktaki yüzeyler pürüzsüz görünür.
+- Bu sürümde model paketi bir kez yeniden indirilir.
+
 ## v0.39.0
 - **Gerçekçi atlar:** Kır At ve Ak Boz At artık gerçek fotoğraf dokulu, gerçekçi bir at modeliyle.
   - Kır At doğal doru rengiyle (alnında beyaz akıtma), Ak Boz At açık boz tonunda.

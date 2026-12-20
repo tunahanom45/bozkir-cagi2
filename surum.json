@@ -1,8 +1,8 @@
 {
-  "version": "0.39.0",
-  "pck": "oyun_0.39.0.pck",
-  "sha256": "cd7488d158008b39c634beedd2a0bbb39f35179ac7f1e0c36e4fbd6ac1c421a0",
-  "varlik": 7,
+  "version": "0.39.1",
+  "pck": "oyun_0.39.1.pck",
+  "sha256": "cd4059dc1b2175a969a47959961cafc671a462589f178e62166d97759f8b3882",
+  "varlik": 8,
   "exe": {
     "Windows": {
       "surum": 2,
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Gerçekçi atlar:** Kır At ve Ak Boz At artık gerçek fotoğraf dokulu, gerçekçi bir at modeliyle.\n  - Kır At doğal doru rengiyle (alnında beyaz akıtma), Ak Boz At açık boz tonunda.\n  - Yele ve kuyruk eklendi; kuyruk koşarken savrulur.\n  - Durunca dinlenir, yürürken adımlar, koşarken tırısa kalkar.\n  - Sade deri eyer, üzengi ve dizgin.\n- Bozkurt ve Ak Geyik aynı kaldı.\n- Bu sürümde model paketi bir kez yeniden indirilir."
+  "notes": "- **Görüntü kalitesi düzeltildi:** karakter, dünya ve at dokuları uzaktan bakınca \"piksel piksel\" / karıncalı görünüyordu. Tüm 3D dokular artık mipmap'li; uzaktaki yüzeyler pürüzsüz görünür.\n- Bu sürümde model paketi bir kez yeniden indirilir."
 }
