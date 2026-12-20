@@ -1,5 +1,14 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.29.0
+- **Av Yardımcısı (Y tuşu ya da oto av düğmesine sağ tık):** oto avı ayrıntılı ayarla.
+  - **Saldırı:** 7 saldırı becerisi, 6 güçlendirme becerisi ve 10 güçlendirme eşyası (Çiy vb.) yuvası. Yuvalar boşsa oto av yalnızca normal saldırı yapar.
+  - **İyileşme:** 2 can + 2 mana iksiri yuvası; yüzde eşiğinin altına düşünce içer.
+  - **Ayarlar:** başkalarının hedefini atla, merkeze dön, Yalnızca TP (süre harcanmaz, eşya/altın düşmez), iksir bitince / çanta dolunca dur, ölünce dirilip ava dön.
+  - **Toplama filtresi:** kategoriler, arama ve işaretli eşyaları otomatik toplama.
+  - **Av süresi:** biriken süre, bugün kullanılan, elle av / zindan / etkinlik ilerlemesi.
+  - Av alanı kaydırıcıyla 30 m'ye kadar genişletilebilir; üstte TP, altın, eşya, iksir ve ölüm sayaçları.
+
 ## v0.28.0
 - **Günlük Buyruklar (J):** her gün seviyene uygun 3 görev (canavar, boss, malzeme, balık, sandık, Kor Ocağı, araştırma, Ak Ejder). Her biri TP, altın ve taş/Çiy verir. Üçünü bitirince **Günün Sandığı** açılır (Koruma Mührü, bazen Ek Efsun Taşı). Bitmemiş bir görevi günde bir kez 200 altına değiştirebilirsin.
 - **Bozkır Armağanı:** her gün ilk girişte 7 günlük döngüden ödül al. Gün kaçırırsan sıra sıfırlanmaz; 7. gün nadir sandık.

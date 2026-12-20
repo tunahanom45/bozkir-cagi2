@@ -1,7 +1,7 @@
 {
-  "version": "0.28.0",
-  "pck": "oyun_0.28.0.pck",
-  "sha256": "c71cddcae9c3a0c1edccccabcdbb4b360bd10e5516ea83ca99cbaef4fa5fe128",
+  "version": "0.29.0",
+  "pck": "oyun_0.29.0.pck",
+  "sha256": "59ff91c4bdae82cb0ba6f69e8d2a881c4c11167bed45de9b857eb5e1c9e2200f",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Günlük Buyruklar (J):** her gün seviyene uygun 3 görev (canavar, boss, malzeme, balık, sandık, Kor Ocağı, araştırma, Ak Ejder). Her biri TP, altın ve taş/Çiy verir. Üçünü bitirince **Günün Sandığı** açılır (Koruma Mührü, bazen Ek Efsun Taşı). Bitmemiş bir görevi günde bir kez 200 altına değiştirebilirsin.\n- **Bozkır Armağanı:** her gün ilk girişte 7 günlük döngüden ödül al. Gün kaçırırsan sıra sıfırlanmaz; 7. gün nadir sandık.\n- **Ganimet Rehberi (G):** bir eşyanın nereden düştüğünü (canavar, boss, dükkân, balık, görev…) ya da bir canavarın ne düşürdüğünü gör."
+  "notes": "- **Av Yardımcısı (Y tuşu ya da oto av düğmesine sağ tık):** oto avı ayrıntılı ayarla.\n  - **Saldırı:** 7 saldırı becerisi, 6 güçlendirme becerisi ve 10 güçlendirme eşyası (Çiy vb.) yuvası. Yuvalar boşsa oto av yalnızca normal saldırı yapar.\n  - **İyileşme:** 2 can + 2 mana iksiri yuvası; yüzde eşiğinin altına düşünce içer.\n  - **Ayarlar:** başkalarının hedefini atla, merkeze dön, Yalnızca TP (süre harcanmaz, eşya/altın düşmez), iksir bitince / çanta dolunca dur, ölünce dirilip ava dön.\n  - **Toplama filtresi:** kategoriler, arama ve işaretli eşyaları otomatik toplama.\n  - **Av süresi:** biriken süre, bugün kullanılan, elle av / zindan / etkinlik ilerlemesi.\n  - Av alanı kaydırıcıyla 30 m'ye kadar genişletilebilir; üstte TP, altın, eşya, iksir ve ölüm sayaçları."
 }
