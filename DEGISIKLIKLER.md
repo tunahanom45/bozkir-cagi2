@@ -1,5 +1,14 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.39.0
+- **Gerçekçi atlar:** Kır At ve Ak Boz At artık gerçek fotoğraf dokulu, gerçekçi bir at modeliyle.
+  - Kır At doğal doru rengiyle (alnında beyaz akıtma), Ak Boz At açık boz tonunda.
+  - Yele ve kuyruk eklendi; kuyruk koşarken savrulur.
+  - Durunca dinlenir, yürürken adımlar, koşarken tırısa kalkar.
+  - Sade deri eyer, üzengi ve dizgin.
+- Bozkurt ve Ak Geyik aynı kaldı.
+- Bu sürümde model paketi bir kez yeniden indirilir.
+
 ## v0.38.1
 - **Binekler doğallaştırıldı:** biraz daha küçük; parıltılar, ışık izleri ve zırh plakaları kaldırıldı.
   - Doğal renkler: Kır At doru (siyah yele ve kuyruk), Ak Boz At kirli beyaz-gri, Bozkurt gri-kahve, Ak Geyik açık kahve (kemik renkli boynuz).
