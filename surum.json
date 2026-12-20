@@ -1,7 +1,7 @@
 {
-  "version": "0.34.0",
-  "pck": "oyun_0.34.0.pck",
-  "sha256": "d79593ba2b90608279ce0bd3d1097647bf92b6b877bdf994d2d2b8ff465900cf",
+  "version": "0.35.0",
+  "pck": "oyun_0.35.0.pck",
+  "sha256": "29e02fd0a34ec576c75755a72ac97c5025a077fe42f9144a98f20c40373a4bce",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Oyuncu pazarı (tezgâh):** köyde çanta penceresindeki **Tezgâh Kur** düğmesi ya da **/tezgah** ile 8 yuvalı tezgâh aç, eşyalarına fiyat koy, başlık yaz. Tezgâh açıkken yerinden kıpırdayamazsın; başında tabela görünür.\n  - Başkasının tezgâhına tıkla ya da E'ye bas: eşyaları (efsun satırlarıyla) gör ve satın al. Satıcıya %3 komisyon kesilerek altın gider.\n  - Oyundan çıkınca ya da tezgâhı kapatınca satılmayan eşyalar çantana döner.\n- **Düello:** bir oyuncuya tıklayıp **Düello teklif et** ya da **/duello <ad>**. Kabul edilince 3-2-1 ve 25 m'lik halka.\n  - Canı 1'e inen ya da halkadan çıkan kaybeder; kimse ölmez, kayıp yok. 3 dakika dolarsa canı yüksek olan kazanır.\n  - Galibiyetler sıralamada (O) **Düello** sütununda."
+  "notes": "- **Eşya Birleştirme (Demirci → Birleştir):** aynı türden ve aynı kademeden **3 adet +6** (ya da üstü) eşyayı birleştir, bir **üst kademe** eşya al (sınıfına uygun, +0).\n  - Nadirlik girdilerin ortalamasına göre belirlenir (ör. Nadir + Nadir + Destansı → %67 Nadir, %33 Destansı).\n  - **Efsunu koru:** girdilerden birinin efsun satırlarını yeni eşyaya taşı (1 Nitelik Taşı; kadim satırlar taşınmaz).\n  - Bedel altın + Demir Tozu, başarı %100. Kuşanılmış eşya kullanılamaz."
 }

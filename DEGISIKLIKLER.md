@@ -1,5 +1,11 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.35.0
+- **Eşya Birleştirme (Demirci → Birleştir):** aynı türden ve aynı kademeden **3 adet +6** (ya da üstü) eşyayı birleştir, bir **üst kademe** eşya al (sınıfına uygun, +0).
+  - Nadirlik girdilerin ortalamasına göre belirlenir (ör. Nadir + Nadir + Destansı → %67 Nadir, %33 Destansı).
+  - **Efsunu koru:** girdilerden birinin efsun satırlarını yeni eşyaya taşı (1 Nitelik Taşı; kadim satırlar taşınmaz).
+  - Bedel altın + Demir Tozu, başarı %100. Kuşanılmış eşya kullanılamaz.
+
 ## v0.34.0
 - **Oyuncu pazarı (tezgâh):** köyde çanta penceresindeki **Tezgâh Kur** düğmesi ya da **/tezgah** ile 8 yuvalı tezgâh aç, eşyalarına fiyat koy, başlık yaz. Tezgâh açıkken yerinden kıpırdayamazsın; başında tabela görünür.
   - Başkasının tezgâhına tıkla ya da E'ye bas: eşyaları (efsun satırlarıyla) gör ve satın al. Satıcıya %3 komisyon kesilerek altın gider.
