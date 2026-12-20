@@ -1,7 +1,7 @@
 {
-  "version": "0.39.1",
-  "pck": "oyun_0.39.1.pck",
-  "sha256": "cd4059dc1b2175a969a47959961cafc671a462589f178e62166d97759f8b3882",
+  "version": "0.40.0",
+  "pck": "oyun_0.40.0.pck",
+  "sha256": "c8529382c3b5a530f8aeda86dac867b7a9ee3e1ff0740b5230f87f8997417517",
   "varlik": 8,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Görüntü kalitesi düzeltildi:** karakter, dünya ve at dokuları uzaktan bakınca \"piksel piksel\" / karıncalı görünüyordu. Tüm 3D dokular artık mipmap'li; uzaktaki yüzeyler pürüzsüz görünür.\n- Bu sürümde model paketi bir kez yeniden indirilir."
+  "notes": "- **Töz Ağacı (T):** Yeni pasif beceri ağacı! Sv 10'dan itibaren her seviyede 1 Töz puanı kazanırsın (mevcut karakterler puanlarını geriye dönük alır).\n- Üç dal: **Kılıç** (saldırı, kritik, canavara hasar, saldırı hızı), **Can** (azami can, yenilenme, iksir etkisi, mana), **Kalkan** (savunma, hasar azaltma, kaçınma, diriliş koruması).\n- Her dalın en altında güçlü bir anahtar düğüm var: *Av Bozan*, *Ölümsüz Yürek*, *Kayıtsız Duvar*.\n- Aynı anda yalnız bir dal etkindir; dalı köyde ücretsiz değiştirebilirsin (10 dk bekleme). Puanları altınla sıfırlayabilirsin."
 }

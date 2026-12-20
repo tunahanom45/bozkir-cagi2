@@ -1,5 +1,11 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.40.0
+- **Töz Ağacı (T):** Yeni pasif beceri ağacı! Sv 10'dan itibaren her seviyede 1 Töz puanı kazanırsın (mevcut karakterler puanlarını geriye dönük alır).
+- Üç dal: **Kılıç** (saldırı, kritik, canavara hasar, saldırı hızı), **Can** (azami can, yenilenme, iksir etkisi, mana), **Kalkan** (savunma, hasar azaltma, kaçınma, diriliş koruması).
+- Her dalın en altında güçlü bir anahtar düğüm var: *Av Bozan*, *Ölümsüz Yürek*, *Kayıtsız Duvar*.
+- Aynı anda yalnız bir dal etkindir; dalı köyde ücretsiz değiştirebilirsin (10 dk bekleme). Puanları altınla sıfırlayabilirsin.
+
 ## v0.39.1
 - **Görüntü kalitesi düzeltildi:** karakter, dünya ve at dokuları uzaktan bakınca "piksel piksel" / karıncalı görünüyordu. Tüm 3D dokular artık mipmap'li; uzaktaki yüzeyler pürüzsüz görünür.
 - Bu sürümde model paketi bir kez yeniden indirilir.
