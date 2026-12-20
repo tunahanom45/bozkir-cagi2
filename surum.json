@@ -1,7 +1,7 @@
 {
-  "version": "0.26.0",
-  "pck": "oyun_0.26.0.pck",
-  "sha256": "2ca663908827c15f8c2d7f62ab92b9d7a58795a9dc43ab4a9a116a232f9abab8",
+  "version": "0.26.1",
+  "pck": "oyun_0.26.1.pck",
+  "sha256": "5a83ed728f643ea5813c21fc2a663e18b28d20fb378d286f2bb2cdaac46a029d",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Göl ve Balıkçı Oruç:** Köyün kuzeybatısında, iskeleli bir göl. Balıkçı Oruç'tan **Olta** (25 altın) ve **Yem** (2 altın) alınır; tuttuğun balıkları ve incileri ona satabilirsin.\n- **Balık tutma (F tuşu):** Göl kıyısında, çantanda olta ve yem varken F'ye bas: olta atılır (her atış 1 yem). Birkaç saniye sonra \"**Vurdu! [F] çek!**\" çıkar; o anda F'ye basarsan balığı yakalarsın. Erken ya da geç çekersen balık kaçar.\n- **Yakalananlar:** Sazan, Alabalık, Turna Balığı, nadiren **Altın Balık** ve **İnci**, çok nadiren küçük bir hazine sandığı (altın ya da Kor Taşı).\n- **Pişirme:** Oruç'un yanındayken balığa sağ tıkla → **Balık Kızartması**. Yiyince can verir ve 10 dakika azami canı %5 artırır.\n- **Balıkçılık seviyesi:** Tuttukça artar ve nadir balık şansını biraz yükseltir."
+  "notes": "- Oto av süresi artık **birikir**: her gün **5 saat** eklenir, kullanmadığın süre kaybolmaz ve en fazla **35 saate** (7 gün) kadar birikir. Örneğin 2 gün hiç kullanmazsan üçüncü gün 15 saatin olur. Kalan süre düğmede yazar.\n- GM: `/otoav bakiye <saniye>` biriken süreyi ayarlar, `/otoav sifirla` 5 saate çeker."
 }

@@ -1,5 +1,9 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.26.1 — Oto av süresi artık birikiyor
+- Oto av süresi artık **birikir**: her gün **5 saat** eklenir, kullanmadığın süre kaybolmaz ve en fazla **35 saate** (7 gün) kadar birikir. Örneğin 2 gün hiç kullanmazsan üçüncü gün 15 saatin olur. Kalan süre düğmede yazar.
+- GM: `/otoav bakiye <saniye>` biriken süreyi ayarlar, `/otoav sifirla` 5 saate çeker.
+
 ## v0.26.0 — Balıkçılık
 - **Göl ve Balıkçı Oruç:** Köyün kuzeybatısında, iskeleli bir göl. Balıkçı Oruç'tan **Olta** (25 altın) ve **Yem** (2 altın) alınır; tuttuğun balıkları ve incileri ona satabilirsin.
 - **Balık tutma (F tuşu):** Göl kıyısında, çantanda olta ve yem varken F'ye bas: olta atılır (her atış 1 yem). Birkaç saniye sonra "**Vurdu! [F] çek!**" çıkar; o anda F'ye basarsan balığı yakalarsın. Erken ya da geç çekersen balık kaçar.
