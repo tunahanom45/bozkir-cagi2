@@ -1,5 +1,15 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.36.0
+- **Açık dünya bossları artık mekanik kullanıyor:**
+  - **Yer işareti:** altına kırmızı daire koyar — dolmadan dışına çık!
+  - **Halka:** bossun çevresinde turuncu halka belirir — dolmadan halkanın dışına kaç!
+  - **Çağırma:** canı yarıya inince yardımcı canavarlar çağırır.
+  - **Öfke:** canı %30'un altına inince daha hızlı vurur.
+  - Kara Han, Gölge Kağan, Erlik Beyi ve Ak Ejder'in her biri farklı mekanik setine sahip; yüksek seviyeli bosslar daha sık kullanır.
+  - Ak Ejder tek vuruşta canının %50'sinden fazlasını kaybetmez.
+- **Av Yardımcısı → Parti liderini takip et** artık çalışıyor: oto av liderin peşinden gider, önce liderin hedefine saldırır.
+
 ## v0.35.0
 - **Eşya Birleştirme (Demirci → Birleştir):** aynı türden ve aynı kademeden **3 adet +6** (ya da üstü) eşyayı birleştir, bir **üst kademe** eşya al (sınıfına uygun, +0).
   - Nadirlik girdilerin ortalamasına göre belirlenir (ör. Nadir + Nadir + Destansı → %67 Nadir, %33 Destansı).

@@ -1,7 +1,7 @@
 {
-  "version": "0.35.0",
-  "pck": "oyun_0.35.0.pck",
-  "sha256": "29e02fd0a34ec576c75755a72ac97c5025a077fe42f9144a98f20c40373a4bce",
+  "version": "0.36.0",
+  "pck": "oyun_0.36.0.pck",
+  "sha256": "4ba001831bfbbe55f1089c83be5c1ac3b8b4b6e04dca1c73d328ab502c4eabd3",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Eşya Birleştirme (Demirci → Birleştir):** aynı türden ve aynı kademeden **3 adet +6** (ya da üstü) eşyayı birleştir, bir **üst kademe** eşya al (sınıfına uygun, +0).\n  - Nadirlik girdilerin ortalamasına göre belirlenir (ör. Nadir + Nadir + Destansı → %67 Nadir, %33 Destansı).\n  - **Efsunu koru:** girdilerden birinin efsun satırlarını yeni eşyaya taşı (1 Nitelik Taşı; kadim satırlar taşınmaz).\n  - Bedel altın + Demir Tozu, başarı %100. Kuşanılmış eşya kullanılamaz."
+  "notes": "- **Açık dünya bossları artık mekanik kullanıyor:**\n  - **Yer işareti:** altına kırmızı daire koyar — dolmadan dışına çık!\n  - **Halka:** bossun çevresinde turuncu halka belirir — dolmadan halkanın dışına kaç!\n  - **Çağırma:** canı yarıya inince yardımcı canavarlar çağırır.\n  - **Öfke:** canı %30'un altına inince daha hızlı vurur.\n  - Kara Han, Gölge Kağan, Erlik Beyi ve Ak Ejder'in her biri farklı mekanik setine sahip; yüksek seviyeli bosslar daha sık kullanır.\n  - Ak Ejder tek vuruşta canının %50'sinden fazlasını kaybetmez.\n- **Av Yardımcısı → Parti liderini takip et** artık çalışıyor: oto av liderin peşinden gider, önce liderin hedefine saldırır."
 }
