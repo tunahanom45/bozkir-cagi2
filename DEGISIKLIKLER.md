@@ -1,5 +1,10 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.41.0
+- **Meslekler:** Odunculuk, madencilik ve ot toplama geldi! Bölgelerdeki ağaç, maden damarı ve otlara yaklaşıp **F** ile (ya da tıklayarak) topla.
+- Üç kademe kaynak: Kavak/Meşe/Ardıç Odunu, Bakır/Demir/Gümüş Cevheri, Kekik/Adaçayı/Kar Çiçeği. Her mesleğin kendi seviyesi var (1–20); yüksek kademe için meslek seviyesi gerekir. Toplanan düğüm 1–1,5 dk sonra yeniden çıkar.
+- **Zanaat (U):** Topladıklarınla can/ruh iksirleri, 10 dakikalık güç veren yemekler ve Demir Tozu üret. Üretim de Zanaatkâr seviyeni yükseltir.
+
 ## v0.40.0
 - **Töz Ağacı (T):** Yeni pasif beceri ağacı! Sv 10'dan itibaren her seviyede 1 Töz puanı kazanırsın (mevcut karakterler puanlarını geriye dönük alır).
 - Üç dal: **Kılıç** (saldırı, kritik, canavara hasar, saldırı hızı), **Can** (azami can, yenilenme, iksir etkisi, mana), **Kalkan** (savunma, hasar azaltma, kaçınma, diriliş koruması).

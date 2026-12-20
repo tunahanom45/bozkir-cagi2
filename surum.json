@@ -1,7 +1,7 @@
 {
-  "version": "0.40.0",
-  "pck": "oyun_0.40.0.pck",
-  "sha256": "c8529382c3b5a530f8aeda86dac867b7a9ee3e1ff0740b5230f87f8997417517",
+  "version": "0.41.0",
+  "pck": "oyun_0.41.0.pck",
+  "sha256": "d8e4f924a556667ad1cd1f2cd05b8a1b00d94f3a8a2bc1583cbaf35ea7be49c3",
   "varlik": 8,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Töz Ağacı (T):** Yeni pasif beceri ağacı! Sv 10'dan itibaren her seviyede 1 Töz puanı kazanırsın (mevcut karakterler puanlarını geriye dönük alır).\n- Üç dal: **Kılıç** (saldırı, kritik, canavara hasar, saldırı hızı), **Can** (azami can, yenilenme, iksir etkisi, mana), **Kalkan** (savunma, hasar azaltma, kaçınma, diriliş koruması).\n- Her dalın en altında güçlü bir anahtar düğüm var: *Av Bozan*, *Ölümsüz Yürek*, *Kayıtsız Duvar*.\n- Aynı anda yalnız bir dal etkindir; dalı köyde ücretsiz değiştirebilirsin (10 dk bekleme). Puanları altınla sıfırlayabilirsin."
+  "notes": "- **Meslekler:** Odunculuk, madencilik ve ot toplama geldi! Bölgelerdeki ağaç, maden damarı ve otlara yaklaşıp **F** ile (ya da tıklayarak) topla.\n- Üç kademe kaynak: Kavak/Meşe/Ardıç Odunu, Bakır/Demir/Gümüş Cevheri, Kekik/Adaçayı/Kar Çiçeği. Her mesleğin kendi seviyesi var (1–20); yüksek kademe için meslek seviyesi gerekir. Toplanan düğüm 1–1,5 dk sonra yeniden çıkar.\n- **Zanaat (U):** Topladıklarınla can/ruh iksirleri, 10 dakikalık güç veren yemekler ve Demir Tozu üret. Üretim de Zanaatkâr seviyeni yükseltir."
 }
