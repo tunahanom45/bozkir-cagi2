@@ -1,5 +1,12 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.33.0
+- **Canavar ve boss dengesi:** tüm canavarlar seviye sırasına göre düzgün artan bir eğriye çekildi.
+  - Normal canavarlar daha az canlı (seviyene uygun eşyayla ~6 vuruş), saldırıları seviyeyle düzenli artar.
+  - Bosslar aynı seviyedeki normalin ~18 katı can, ~2 katı saldırı; TP ve altın ödülleri seviyeyle orantılı.
+  - Ganimet kademeleri düzeltildi: düşük seviyeli canavar/boss artık çok yüksek kademe eşya düşürmez; bosslar kendi kademesinin eşyasını belirgin oranda düşürür.
+  - Ak Ejder ve zindan bossları da yeni eğriye göre ayarlandı.
+
 ## v0.32.0
 - **Zindanlar!** Köydeki **Kurgan Bekçisi**'ne E ile konuş.
   - **Kemik Mağarası** (Sv 8+, boss Kara Han) ve **Ayaz Kurganı** (Sv 18+, boss Gölge Kağan): 3 canavar dalgası + boss, 20 dakika süre.

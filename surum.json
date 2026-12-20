@@ -1,7 +1,7 @@
 {
-  "version": "0.32.0",
-  "pck": "oyun_0.32.0.pck",
-  "sha256": "6200d22262047285d9efb46f9dd7630aa2f344db0e056fddab10d57275eda6da",
+  "version": "0.33.0",
+  "pck": "oyun_0.33.0.pck",
+  "sha256": "e8e98c732409c661e7b97353ca459004fb0adb0a3e9df6ded37b0b5637ee1cfa",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Zindanlar!** Köydeki **Kurgan Bekçisi**'ne E ile konuş.\n  - **Kemik Mağarası** (Sv 8+, boss Kara Han) ve **Ayaz Kurganı** (Sv 18+, boss Gölge Kağan): 3 canavar dalgası + boss, 20 dakika süre.\n  - Zorluk: **Normal / Zor / Kâbus** — canavarlar 1x / 1,8x / 3x güçlü, ganimet de artar. Zor ve Kâbus için Ekipman Puanı (EP) şartı var.\n  - Günde toplam **5 giriş** hakkı. Tek başına ya da partiyle (lider başlatır, 40 m içindeki üyeler birlikte girer).\n  - **Boss yere kırmızı daire işaretler** — 3 saniye içinde dışına çık! Canı yarıya inince öfkelenir: daha sık işaret ve yardımcı canavarlar.\n  - Boss ölünce herkese kendi **Zafer Sandığı** (Kor Taşı, Efsun Taşı, Koruma Mührü, nadir eşya, küçük kadim taş şansı).\n  - Tek başına bitirdiğin her zindan **+15 dk oto av süresi** verir (günde en çok 15)."
+  "notes": "- **Canavar ve boss dengesi:** tüm canavarlar seviye sırasına göre düzgün artan bir eğriye çekildi.\n  - Normal canavarlar daha az canlı (seviyene uygun eşyayla ~6 vuruş), saldırıları seviyeyle düzenli artar.\n  - Bosslar aynı seviyedeki normalin ~18 katı can, ~2 katı saldırı; TP ve altın ödülleri seviyeyle orantılı.\n  - Ganimet kademeleri düzeltildi: düşük seviyeli canavar/boss artık çok yüksek kademe eşya düşürmez; bosslar kendi kademesinin eşyasını belirgin oranda düşürür.\n  - Ak Ejder ve zindan bossları da yeni eğriye göre ayarlandı."
 }
