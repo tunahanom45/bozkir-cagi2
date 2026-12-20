@@ -1,5 +1,11 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.45.1
+- **Zindanda ölünce artık köye atılmıyorsun.** Ölüm penceresinde 5 saniye sonra açılan iki seçenek var: **Burada Doğ** (olduğun yerde, yarım canla) ve **Başta Başla** (zindan girişinde, tam canla). İstersen "Zindandan Çık" ile köye dönebilirsin.
+- Tek başına ya da tüm ekip ölse bile zindan hemen bitmiyor; 60 saniye içinde kimse doğmazsa başarısız sayılır.
+- Av Yardımcısı'nın otomatik dirilmesi zindanda devre dışı (seni köye atıyordu).
+- Önceki zindandan kalan ganimet sandıkları artık yeni girdiğin zindanda görünmüyor.
+
 ## v0.45.0
 - **Açık PvP:** Gölge Diyarı ve Kuzey Diyarı artık PvP bölgesi (harita ortasındaki kamplar hariç). Bozkır, köy ve zindanlar güvenli. Bölgeye girince uyarı çıkar, mini haritanın altında kırmızı "PvP Bölgesi" yazar.
 - Oyuncuya saldırmak için **Ctrl + sol tık** (düz tıklama oyuncuya saldırmaz); sonra R otomatik saldırı, yetenekler hedefe gider, ESC bırakır. Oto av oyunculara asla saldırmaz.

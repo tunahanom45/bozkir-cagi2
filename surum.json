@@ -1,7 +1,7 @@
 {
-  "version": "0.45.0",
-  "pck": "oyun_0.45.0.pck",
-  "sha256": "df6b55d7a3f21c5393af210534ec1652519a3f44f50fc99bb18f2ed7316bb9c7",
+  "version": "0.45.1",
+  "pck": "oyun_0.45.1.pck",
+  "sha256": "3a1b8522215de870d5d5644a654088304d5dd275eb9be80a3c8b538588293635",
   "varlik": 8,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Açık PvP:** Gölge Diyarı ve Kuzey Diyarı artık PvP bölgesi (harita ortasındaki kamplar hariç). Bozkır, köy ve zindanlar güvenli. Bölgeye girince uyarı çıkar, mini haritanın altında kırmızı \"PvP Bölgesi\" yazar.\n- Oyuncuya saldırmak için **Ctrl + sol tık** (düz tıklama oyuncuya saldırmaz); sonra R otomatik saldırı, yetenekler hedefe gider, ESC bırakır. Oto av oyunculara asla saldırmaz.\n- Koruma: Sv 15 altı oyuncular saldıramaz ve saldırılamaz; parti üyeleri birbirine vuramaz; yeniden doğunca 5 sn koruma; güvenli bölgeye kaçan saldırılamaz. PvP'de hasar %60'tır.\n- **Savaş Puanı:** Öldüren +5, ölen −3. Aynı kişiyi 10 dk içinde tekrar öldürmek ya da 10+ seviye küçüğü öldürmek puan vermez. 3/5/10 öldürme serisi duyurulur, seriyi bitiren +5 ek puan alır. Ölünce eşya ya da altın kaybı yok.\n- Sıralama (O) penceresinde yeni **Savaş Puanı** sekmesi; karakter penceresinde puanın ve serin.\n- Töz Ağacı ve beceri kademeleri PvP ve düelloda da çalışır. Düelloda zamana yayılan hasar artık saniye saniye işler."
+  "notes": "- **Zindanda ölünce artık köye atılmıyorsun.** Ölüm penceresinde 5 saniye sonra açılan iki seçenek var: **Burada Doğ** (olduğun yerde, yarım canla) ve **Başta Başla** (zindan girişinde, tam canla). İstersen \"Zindandan Çık\" ile köye dönebilirsin.\n- Tek başına ya da tüm ekip ölse bile zindan hemen bitmiyor; 60 saniye içinde kimse doğmazsa başarısız sayılır.\n- Av Yardımcısı'nın otomatik dirilmesi zindanda devre dışı (seni köye atıyordu).\n- Önceki zindandan kalan ganimet sandıkları artık yeni girdiğin zindanda görünmüyor."
 }
