@@ -1,5 +1,12 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.44.0
+- **Beceri Kademeleri:** En yüksek seviyeye (15) ulaşan yetenek Nadir → Destansı → Efsanevi kademeye yükseltilebilir. Her kademe etkiyi %12 artırır, bekleme süresini %5 kısaltır. Gerekenler: Beceri Kitabı + altın (başarı %100 / %70 / %40; başarısızlıkta kitap yanar). Kitaplar boss'lardan, Dünya Bossu'ndan, Kadim Sandık'tan ve Bilge Ata'dan.
+- **Pet Seviyesi ve Besleme:** Petler Sv 1-10 arası gelişir; toplama menzili ve hızı artar, Sv 5'te +%3 altın, Sv 10'da +%5 altın ve +%2 TP. Tokluk zamanla azalır, aç pet ganimet toplamaz. Pet Yemi Tüccar'da ve Zanaat'ta (U).
+- **Silah Halesi:** +7 silah mavi, +8 mor, daha yükseği altın rengi parıldar; herkes görür, karakter seçim ekranında da.
+- **Ekipman Seti:** Envanterde Set 1 / Set 2 — sağ tık (veya uzun bas) kaydeder, sol tık tek seferde giyer. Savaşta değiştirilemez.
+- **Göreve Yürü:** Görev listesindeki göreve tıkla (ya da görev penceresinde "Hedefe Yürü") — karakter hedef NPC'ye ya da canavar bölgesine kendisi yürür, gerekirse kapıdan geçer. Hareket edince iptal olur.
+
 ## v0.43.0
 - **Mühür Parçaları ve Kadim Sandık:** Canavarlardan Kızıl, Gök, Yeşil ve Ak Mühür Parçası düşer (normal canavar %1,5, boss %25; Dünya Bossu ve zindan sandığı garanti verir).
 - Parçaların kademesi canavarın seviyesine göre: Sv 1-10 Bronz, 11-20 Gümüş, 21+ Altın.

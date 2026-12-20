@@ -1,7 +1,7 @@
 {
-  "version": "0.43.0",
-  "pck": "oyun_0.43.0.pck",
-  "sha256": "c44b330549daf5d1ae44d08be68ba08cbb77c17e95d0f670663aabfd12a2b3d3",
+  "version": "0.44.0",
+  "pck": "oyun_0.44.0.pck",
+  "sha256": "cbe8304f875933c1b2f2b58818ac72abf205dcd852693e245bf768121200264a",
   "varlik": 8,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Mühür Parçaları ve Kadim Sandık:** Canavarlardan Kızıl, Gök, Yeşil ve Ak Mühür Parçası düşer (normal canavar %1,5, boss %25; Dünya Bossu ve zindan sandığı garanti verir).\n- Parçaların kademesi canavarın seviyesine göre: Sv 1-10 Bronz, 11-20 Gümüş, 21+ Altın.\n- Aynı kademeden dört rengi topla, parçaya sağ tıkla \"Birleştir\" → **Kadim Sandık**. Sandığa sağ tıkla \"Aç\": altın, iksir, Demir Tozu, Kor Taşı, Koruma Mührü, Efsun Taşı; şanslıysan Kadim taşlar ya da bölgene uygun ekipman!\n- Parçalar tezgâhta satılabilir, takas edilebilir. Ganimet Rehberi (G) nereden düştüklerini gösterir.\n- Envanter ve diğer pencereler açıkken sağdaki menü düğmeleri artık onların üstüne binmiyor."
+  "notes": "- **Beceri Kademeleri:** En yüksek seviyeye (15) ulaşan yetenek Nadir → Destansı → Efsanevi kademeye yükseltilebilir. Her kademe etkiyi %12 artırır, bekleme süresini %5 kısaltır. Gerekenler: Beceri Kitabı + altın (başarı %100 / %70 / %40; başarısızlıkta kitap yanar). Kitaplar boss'lardan, Dünya Bossu'ndan, Kadim Sandık'tan ve Bilge Ata'dan.\n- **Pet Seviyesi ve Besleme:** Petler Sv 1-10 arası gelişir; toplama menzili ve hızı artar, Sv 5'te +%3 altın, Sv 10'da +%5 altın ve +%2 TP. Tokluk zamanla azalır, aç pet ganimet toplamaz. Pet Yemi Tüccar'da ve Zanaat'ta (U).\n- **Silah Halesi:** +7 silah mavi, +8 mor, daha yükseği altın rengi parıldar; herkes görür, karakter seçim ekranında da.\n- **Ekipman Seti:** Envanterde Set 1 / Set 2 — sağ tık (veya uzun bas) kaydeder, sol tık tek seferde giyer. Savaşta değiştirilemez.\n- **Göreve Yürü:** Görev listesindeki göreve tıkla (ya da görev penceresinde \"Hedefe Yürü\") — karakter hedef NPC'ye ya da canavar bölgesine kendisi yürür, gerekirse kapıdan geçer. Hareket edince iptal olur."
 }
