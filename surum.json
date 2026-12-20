@@ -1,7 +1,7 @@
 {
-  "version": "0.31.0",
-  "pck": "oyun_0.31.0.pck",
-  "sha256": "69d7d057ce8e203192acf51a8326eb562e27ffefa4e0c84bbe5dd63ddd046483",
+  "version": "0.32.0",
+  "pck": "oyun_0.32.0.pck",
+  "sha256": "6200d22262047285d9efb46f9dd7630aa2f344db0e056fddab10d57275eda6da",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Kor Ocağı yeni başarı oranları:** +1 %100, +2 %90, +3 %80, +4 %70, +5 %60, +6 %40, +7 %20, +8 %10.\n- **Şans artır:** Kor Ocağı'nda altın harcayarak başarı şansını +%5 / +%10 / +%15 artırabilirsin (en çok %100). Koruma Mührü ile birlikte kullanılabilir.\n- **Parçala (Demirci):** çantadaki silah, zırh ve takıları parçalayıp **Demir Tozu** al. Nadirlik, artı ve efsun satırı arttıkça daha çok toz çıkar. Kuşanılmış eşya parçalanmaz; nadir ve +5 üstü eşyalar için onay sorulur.\n- **Demir Tozu ile alışveriş (Demirci):** Kor Taşı, Koruma Mührü, Efsun Taşı, Ek Efsun Taşı ve Nitelik Taşı."
+  "notes": "- **Zindanlar!** Köydeki **Kurgan Bekçisi**'ne E ile konuş.\n  - **Kemik Mağarası** (Sv 8+, boss Kara Han) ve **Ayaz Kurganı** (Sv 18+, boss Gölge Kağan): 3 canavar dalgası + boss, 20 dakika süre.\n  - Zorluk: **Normal / Zor / Kâbus** — canavarlar 1x / 1,8x / 3x güçlü, ganimet de artar. Zor ve Kâbus için Ekipman Puanı (EP) şartı var.\n  - Günde toplam **5 giriş** hakkı. Tek başına ya da partiyle (lider başlatır, 40 m içindeki üyeler birlikte girer).\n  - **Boss yere kırmızı daire işaretler** — 3 saniye içinde dışına çık! Canı yarıya inince öfkelenir: daha sık işaret ve yardımcı canavarlar.\n  - Boss ölünce herkese kendi **Zafer Sandığı** (Kor Taşı, Efsun Taşı, Koruma Mührü, nadir eşya, küçük kadim taş şansı).\n  - Tek başına bitirdiğin her zindan **+15 dk oto av süresi** verir (günde en çok 15)."
 }

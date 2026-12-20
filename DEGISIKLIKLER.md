@@ -1,5 +1,14 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.32.0
+- **Zindanlar!** Köydeki **Kurgan Bekçisi**'ne E ile konuş.
+  - **Kemik Mağarası** (Sv 8+, boss Kara Han) ve **Ayaz Kurganı** (Sv 18+, boss Gölge Kağan): 3 canavar dalgası + boss, 20 dakika süre.
+  - Zorluk: **Normal / Zor / Kâbus** — canavarlar 1x / 1,8x / 3x güçlü, ganimet de artar. Zor ve Kâbus için Ekipman Puanı (EP) şartı var.
+  - Günde toplam **5 giriş** hakkı. Tek başına ya da partiyle (lider başlatır, 40 m içindeki üyeler birlikte girer).
+  - **Boss yere kırmızı daire işaretler** — 3 saniye içinde dışına çık! Canı yarıya inince öfkelenir: daha sık işaret ve yardımcı canavarlar.
+  - Boss ölünce herkese kendi **Zafer Sandığı** (Kor Taşı, Efsun Taşı, Koruma Mührü, nadir eşya, küçük kadim taş şansı).
+  - Tek başına bitirdiğin her zindan **+15 dk oto av süresi** verir (günde en çok 15).
+
 ## v0.31.0
 - **Kor Ocağı yeni başarı oranları:** +1 %100, +2 %90, +3 %80, +4 %70, +5 %60, +6 %40, +7 %20, +8 %10.
 - **Şans artır:** Kor Ocağı'nda altın harcayarak başarı şansını +%5 / +%10 / +%15 artırabilirsin (en çok %100). Koruma Mührü ile birlikte kullanılabilir.
