@@ -1,7 +1,7 @@
 {
-  "version": "0.29.0",
-  "pck": "oyun_0.29.0.pck",
-  "sha256": "59ff91c4bdae82cb0ba6f69e8d2a881c4c11167bed45de9b857eb5e1c9e2200f",
+  "version": "0.30.0",
+  "pck": "oyun_0.30.0.pck",
+  "sha256": "6f15b45fc8c951da30b4f9eb3f06ea1949f4e9adb4019d474d75a96aa5b0578e",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Av Yardımcısı (Y tuşu ya da oto av düğmesine sağ tık):** oto avı ayrıntılı ayarla.\n  - **Saldırı:** 7 saldırı becerisi, 6 güçlendirme becerisi ve 10 güçlendirme eşyası (Çiy vb.) yuvası. Yuvalar boşsa oto av yalnızca normal saldırı yapar.\n  - **İyileşme:** 2 can + 2 mana iksiri yuvası; yüzde eşiğinin altına düşünce içer.\n  - **Ayarlar:** başkalarının hedefini atla, merkeze dön, Yalnızca TP (süre harcanmaz, eşya/altın düşmez), iksir bitince / çanta dolunca dur, ölünce dirilip ava dön.\n  - **Toplama filtresi:** kategoriler, arama ve işaretli eşyaları otomatik toplama.\n  - **Av süresi:** biriken süre, bugün kullanılan, elle av / zindan / etkinlik ilerlemesi.\n  - Av alanı kaydırıcıyla 30 m'ye kadar genişletilebilir; üstte TP, altın, eşya, iksir ve ölüm sayaçları."
+  "notes": "- **Parti sistemi (en çok 5 kişi):** bir oyuncuya tıklayıp \"Partiye davet et\" ya da sohbette **/parti davet <ad>**. Diğer komutlar: /parti ayril, /parti at <ad>, /parti lider <ad>.\n  - Sol üstte parti paneli: üyelerin seviyesi, sınıfı, can ve mana çubukları, lider tacı. Mini haritada üyeler yeşil nokta.\n  - **Ortak TP:** 40 m içindeki üyeler kesilen canavarın TP'sini paylaşır, her ek üye için +%10 parti bonusu.\n  - **Ortak ganimet:** partideki herkes sandıkları açabilir.\n- **Ekipman Puanı (EP):** kuşandığın eşyaların gücü tek sayıda (seviye, artı, nadirlik, efsunlar, kadim satırlar, silah evrimi). Sol üstte, karakter penceresinde ve sıralamada (O) görünür. İleride zindan girişlerinde kullanılacak."
 }

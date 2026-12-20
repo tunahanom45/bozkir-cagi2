@@ -1,5 +1,12 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.30.0
+- **Parti sistemi (en çok 5 kişi):** bir oyuncuya tıklayıp "Partiye davet et" ya da sohbette **/parti davet <ad>**. Diğer komutlar: /parti ayril, /parti at <ad>, /parti lider <ad>.
+  - Sol üstte parti paneli: üyelerin seviyesi, sınıfı, can ve mana çubukları, lider tacı. Mini haritada üyeler yeşil nokta.
+  - **Ortak TP:** 40 m içindeki üyeler kesilen canavarın TP'sini paylaşır, her ek üye için +%10 parti bonusu.
+  - **Ortak ganimet:** partideki herkes sandıkları açabilir.
+- **Ekipman Puanı (EP):** kuşandığın eşyaların gücü tek sayıda (seviye, artı, nadirlik, efsunlar, kadim satırlar, silah evrimi). Sol üstte, karakter penceresinde ve sıralamada (O) görünür. İleride zindan girişlerinde kullanılacak.
+
 ## v0.29.0
 - **Av Yardımcısı (Y tuşu ya da oto av düğmesine sağ tık):** oto avı ayrıntılı ayarla.
   - **Saldırı:** 7 saldırı becerisi, 6 güçlendirme becerisi ve 10 güçlendirme eşyası (Çiy vb.) yuvası. Yuvalar boşsa oto av yalnızca normal saldırı yapar.
