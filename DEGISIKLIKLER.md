@@ -1,5 +1,11 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.31.0
+- **Kor Ocağı yeni başarı oranları:** +1 %100, +2 %90, +3 %80, +4 %70, +5 %60, +6 %40, +7 %20, +8 %10.
+- **Şans artır:** Kor Ocağı'nda altın harcayarak başarı şansını +%5 / +%10 / +%15 artırabilirsin (en çok %100). Koruma Mührü ile birlikte kullanılabilir.
+- **Parçala (Demirci):** çantadaki silah, zırh ve takıları parçalayıp **Demir Tozu** al. Nadirlik, artı ve efsun satırı arttıkça daha çok toz çıkar. Kuşanılmış eşya parçalanmaz; nadir ve +5 üstü eşyalar için onay sorulur.
+- **Demir Tozu ile alışveriş (Demirci):** Kor Taşı, Koruma Mührü, Efsun Taşı, Ek Efsun Taşı ve Nitelik Taşı.
+
 ## v0.30.0
 - **Parti sistemi (en çok 5 kişi):** bir oyuncuya tıklayıp "Partiye davet et" ya da sohbette **/parti davet <ad>**. Diğer komutlar: /parti ayril, /parti at <ad>, /parti lider <ad>.
   - Sol üstte parti paneli: üyelerin seviyesi, sınıfı, can ve mana çubukları, lider tacı. Mini haritada üyeler yeşil nokta.
