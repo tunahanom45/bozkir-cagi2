@@ -1,7 +1,7 @@
 {
-  "version": "0.42.0",
-  "pck": "oyun_0.42.0.pck",
-  "sha256": "00558b0df79531907fbdc93d3fcd2db145b066d2a9ad6f0a48616258ed75b4e6",
+  "version": "0.43.0",
+  "pck": "oyun_0.43.0.pck",
+  "sha256": "c44b330549daf5d1ae44d08be68ba08cbb77c17e95d0f670663aabfd12a2b3d3",
   "varlik": 8,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Sefer Yolu (P):** Tamamen ücretsiz sezon bileti! Her sezon 28 gün, 30 kademe.\n- Avlanarak, boss ve dünya bossu keserek, zindan bitirerek, günlük buyruklarla, meslek, üretim ve balıkçılıkla Sefer Puanı kazan. Günlük kazanç tavanı 1500 SP; oto av açıkken canavar puanı yarıya düşer.\n- Her hafta 5 Sefer Görevi yenilenir ve büyük puan verir.\n- Kademe ödülleri: altın, iksir, Demir Tozu, Kor Taşı, Koruma Mührü, Efsun Taşı ve oto av süresi. 10, 20 ve 30. kademede özel paketler; 30. kademede Büyük Sefer Sandığı.\n- Ödülleri \"Al\" ya da \"Hepsini Al\" ile topla; sezon bitince alınmamış ödüller kaybolur."
+  "notes": "- **Mühür Parçaları ve Kadim Sandık:** Canavarlardan Kızıl, Gök, Yeşil ve Ak Mühür Parçası düşer (normal canavar %1,5, boss %25; Dünya Bossu ve zindan sandığı garanti verir).\n- Parçaların kademesi canavarın seviyesine göre: Sv 1-10 Bronz, 11-20 Gümüş, 21+ Altın.\n- Aynı kademeden dört rengi topla, parçaya sağ tıkla \"Birleştir\" → **Kadim Sandık**. Sandığa sağ tıkla \"Aç\": altın, iksir, Demir Tozu, Kor Taşı, Koruma Mührü, Efsun Taşı; şanslıysan Kadim taşlar ya da bölgene uygun ekipman!\n- Parçalar tezgâhta satılabilir, takas edilebilir. Ganimet Rehberi (G) nereden düştüklerini gösterir.\n- Envanter ve diğer pencereler açıkken sağdaki menü düğmeleri artık onların üstüne binmiyor."
 }

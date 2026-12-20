@@ -1,5 +1,12 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.43.0
+- **Mühür Parçaları ve Kadim Sandık:** Canavarlardan Kızıl, Gök, Yeşil ve Ak Mühür Parçası düşer (normal canavar %1,5, boss %25; Dünya Bossu ve zindan sandığı garanti verir).
+- Parçaların kademesi canavarın seviyesine göre: Sv 1-10 Bronz, 11-20 Gümüş, 21+ Altın.
+- Aynı kademeden dört rengi topla, parçaya sağ tıkla "Birleştir" → **Kadim Sandık**. Sandığa sağ tıkla "Aç": altın, iksir, Demir Tozu, Kor Taşı, Koruma Mührü, Efsun Taşı; şanslıysan Kadim taşlar ya da bölgene uygun ekipman!
+- Parçalar tezgâhta satılabilir, takas edilebilir. Ganimet Rehberi (G) nereden düştüklerini gösterir.
+- Envanter ve diğer pencereler açıkken sağdaki menü düğmeleri artık onların üstüne binmiyor.
+
 ## v0.42.0
 - **Sefer Yolu (P):** Tamamen ücretsiz sezon bileti! Her sezon 28 gün, 30 kademe.
 - Avlanarak, boss ve dünya bossu keserek, zindan bitirerek, günlük buyruklarla, meslek, üretim ve balıkçılıkla Sefer Puanı kazan. Günlük kazanç tavanı 1500 SP; oto av açıkken canavar puanı yarıya düşer.
