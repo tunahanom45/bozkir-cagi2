@@ -1,7 +1,7 @@
 {
-  "version": "0.45.1",
-  "pck": "oyun_0.45.1.pck",
-  "sha256": "3a1b8522215de870d5d5644a654088304d5dd275eb9be80a3c8b538588293635",
+  "version": "0.46.0",
+  "pck": "oyun_0.46.0.pck",
+  "sha256": "d97ff3221b11aba603ddfe3d1f7b5e1db297c45ff301d3315d40d168deb79b89",
   "varlik": 8,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Zindanda ölünce artık köye atılmıyorsun.** Ölüm penceresinde 5 saniye sonra açılan iki seçenek var: **Burada Doğ** (olduğun yerde, yarım canla) ve **Başta Başla** (zindan girişinde, tam canla). İstersen \"Zindandan Çık\" ile köye dönebilirsin.\n- Tek başına ya da tüm ekip ölse bile zindan hemen bitmiyor; 60 saniye içinde kimse doğmazsa başarısız sayılır.\n- Av Yardımcısı'nın otomatik dirilmesi zindanda devre dışı (seni köye atıyordu).\n- Önceki zindandan kalan ganimet sandıkları artık yeni girdiğin zindanda görünmüyor."
+  "notes": "- **Yeni envanter:** Deri çanta görünümü (dikişli kenar, metal perçinler, gömme yuvalar), daha büyük pencere.\n- **Çanta 4 sayfa, 96 yuva!** Çantanın altındaki 1-2-3-4 sekmeleriyle sayfa değiştir; her sekmede kaç yuvanın dolu olduğu yazar. Mevcut eşyaların olduğu gibi 1. sayfada kalır.\n- Eşyaları sürükleyip başka yuvaya ya da başka sayfanın sekmesine bırakabilirsin; aynı türden yığınlar birleşir. (Takas sürerken yer değiştirilemez.)"
 }

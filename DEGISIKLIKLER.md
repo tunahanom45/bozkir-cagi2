@@ -1,5 +1,10 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.46.0
+- **Yeni envanter:** Deri çanta görünümü (dikişli kenar, metal perçinler, gömme yuvalar), daha büyük pencere.
+- **Çanta 4 sayfa, 96 yuva!** Çantanın altındaki 1-2-3-4 sekmeleriyle sayfa değiştir; her sekmede kaç yuvanın dolu olduğu yazar. Mevcut eşyaların olduğu gibi 1. sayfada kalır.
+- Eşyaları sürükleyip başka yuvaya ya da başka sayfanın sekmesine bırakabilirsin; aynı türden yığınlar birleşir. (Takas sürerken yer değiştirilemez.)
+
 ## v0.45.1
 - **Zindanda ölünce artık köye atılmıyorsun.** Ölüm penceresinde 5 saniye sonra açılan iki seçenek var: **Burada Doğ** (olduğun yerde, yarım canla) ve **Başta Başla** (zindan girişinde, tam canla). İstersen "Zindandan Çık" ile köye dönebilirsin.
 - Tek başına ya da tüm ekip ölse bile zindan hemen bitmiyor; 60 saniye içinde kimse doğmazsa başarısız sayılır.
