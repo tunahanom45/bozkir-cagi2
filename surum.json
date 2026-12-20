@@ -1,8 +1,8 @@
 {
-  "version": "0.36.0",
-  "pck": "oyun_0.36.0.pck",
-  "sha256": "4ba001831bfbbe55f1089c83be5c1ac3b8b4b6e04dca1c73d328ab502c4eabd3",
-  "varlik": 4,
+  "version": "0.37.0",
+  "pck": "oyun_0.37.0.pck",
+  "sha256": "828b3c65672eeba1e223503034f0f25d6d315858b3d4ad73dae84eff8d947ae1",
+  "varlik": 5,
   "exe": {
     "Windows": {
       "surum": 2,
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Açık dünya bossları artık mekanik kullanıyor:**\n  - **Yer işareti:** altına kırmızı daire koyar — dolmadan dışına çık!\n  - **Halka:** bossun çevresinde turuncu halka belirir — dolmadan halkanın dışına kaç!\n  - **Çağırma:** canı yarıya inince yardımcı canavarlar çağırır.\n  - **Öfke:** canı %30'un altına inince daha hızlı vurur.\n  - Kara Han, Gölge Kağan, Erlik Beyi ve Ak Ejder'in her biri farklı mekanik setine sahip; yüksek seviyeli bosslar daha sık kullanır.\n  - Ak Ejder tek vuruşta canının %50'sinden fazlasını kaybetmez.\n- **Av Yardımcısı → Parti liderini takip et** artık çalışıyor: oto av liderin peşinden gider, önce liderin hedefine saldırır."
+  "notes": "- **Binekler!** Atına bin, bozkırda dörtnala koş.\n  - **Kır At:** hız +%40. Tüccar'da (Sv 10+, 20.000 altın).\n  - **Ak Boz At:** hız +%60. Zindan Zafer Sandıklarından nadir düşer.\n  - Bineği çantadan kullanarak kuşan, **H** ile bin/in (1 sn). Saldırınca, yetenek kullanınca ya da hasar alınca attan inersin. Zindanda ve düelloda binilemez.\n  - Diğer oyuncular seni atının üstünde görür.\n- Yardımı gizle/göster tuşu artık **F1**.\n- Bu sürümde model paketi bir kez yeniden indirilir (oyun kendisi yapar)."
 }

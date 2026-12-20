@@ -1,5 +1,14 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.37.0
+- **Binekler!** Atına bin, bozkırda dörtnala koş.
+  - **Kır At:** hız +%40. Tüccar'da (Sv 10+, 20.000 altın).
+  - **Ak Boz At:** hız +%60. Zindan Zafer Sandıklarından nadir düşer.
+  - Bineği çantadan kullanarak kuşan, **H** ile bin/in (1 sn). Saldırınca, yetenek kullanınca ya da hasar alınca attan inersin. Zindanda ve düelloda binilemez.
+  - Diğer oyuncular seni atının üstünde görür.
+- Yardımı gizle/göster tuşu artık **F1**.
+- Bu sürümde model paketi bir kez yeniden indirilir (oyun kendisi yapar).
+
 ## v0.36.0
 - **Açık dünya bossları artık mekanik kullanıyor:**
   - **Yer işareti:** altına kırmızı daire koyar — dolmadan dışına çık!
