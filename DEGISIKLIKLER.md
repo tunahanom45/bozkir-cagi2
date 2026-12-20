@@ -1,5 +1,12 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.42.0
+- **Sefer Yolu (P):** Tamamen ücretsiz sezon bileti! Her sezon 28 gün, 30 kademe.
+- Avlanarak, boss ve dünya bossu keserek, zindan bitirerek, günlük buyruklarla, meslek, üretim ve balıkçılıkla Sefer Puanı kazan. Günlük kazanç tavanı 1500 SP; oto av açıkken canavar puanı yarıya düşer.
+- Her hafta 5 Sefer Görevi yenilenir ve büyük puan verir.
+- Kademe ödülleri: altın, iksir, Demir Tozu, Kor Taşı, Koruma Mührü, Efsun Taşı ve oto av süresi. 10, 20 ve 30. kademede özel paketler; 30. kademede Büyük Sefer Sandığı.
+- Ödülleri "Al" ya da "Hepsini Al" ile topla; sezon bitince alınmamış ödüller kaybolur.
+
 ## v0.41.0
 - **Meslekler:** Odunculuk, madencilik ve ot toplama geldi! Bölgelerdeki ağaç, maden damarı ve otlara yaklaşıp **F** ile (ya da tıklayarak) topla.
 - Üç kademe kaynak: Kavak/Meşe/Ardıç Odunu, Bakır/Demir/Gümüş Cevheri, Kekik/Adaçayı/Kar Çiçeği. Her mesleğin kendi seviyesi var (1–20); yüksek kademe için meslek seviyesi gerekir. Toplanan düğüm 1–1,5 dk sonra yeniden çıkar.

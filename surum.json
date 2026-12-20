@@ -1,7 +1,7 @@
 {
-  "version": "0.41.0",
-  "pck": "oyun_0.41.0.pck",
-  "sha256": "d8e4f924a556667ad1cd1f2cd05b8a1b00d94f3a8a2bc1583cbaf35ea7be49c3",
+  "version": "0.42.0",
+  "pck": "oyun_0.42.0.pck",
+  "sha256": "00558b0df79531907fbdc93d3fcd2db145b066d2a9ad6f0a48616258ed75b4e6",
   "varlik": 8,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Meslekler:** Odunculuk, madencilik ve ot toplama geldi! Bölgelerdeki ağaç, maden damarı ve otlara yaklaşıp **F** ile (ya da tıklayarak) topla.\n- Üç kademe kaynak: Kavak/Meşe/Ardıç Odunu, Bakır/Demir/Gümüş Cevheri, Kekik/Adaçayı/Kar Çiçeği. Her mesleğin kendi seviyesi var (1–20); yüksek kademe için meslek seviyesi gerekir. Toplanan düğüm 1–1,5 dk sonra yeniden çıkar.\n- **Zanaat (U):** Topladıklarınla can/ruh iksirleri, 10 dakikalık güç veren yemekler ve Demir Tozu üret. Üretim de Zanaatkâr seviyeni yükseltir."
+  "notes": "- **Sefer Yolu (P):** Tamamen ücretsiz sezon bileti! Her sezon 28 gün, 30 kademe.\n- Avlanarak, boss ve dünya bossu keserek, zindan bitirerek, günlük buyruklarla, meslek, üretim ve balıkçılıkla Sefer Puanı kazan. Günlük kazanç tavanı 1500 SP; oto av açıkken canavar puanı yarıya düşer.\n- Her hafta 5 Sefer Görevi yenilenir ve büyük puan verir.\n- Kademe ödülleri: altın, iksir, Demir Tozu, Kor Taşı, Koruma Mührü, Efsun Taşı ve oto av süresi. 10, 20 ve 30. kademede özel paketler; 30. kademede Büyük Sefer Sandığı.\n- Ödülleri \"Al\" ya da \"Hepsini Al\" ile topla; sezon bitince alınmamış ödüller kaybolur."
 }
