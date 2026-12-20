@@ -1,5 +1,13 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.38.0
+- **Binekler küçültüldü:** atlar artık karakterlere uygun boyda; binici ata ata biner gibi oturur, bacaklar gövdeye girmez. Binekteyken silah gizlenir.
+- **Eyer ve koşum:** tüm bineklerde eyer, eyer örtüsü, kayışlar ve dizgin.
+- **Yeni efsanevi binekler (hız +%75, Sv 20+):**
+  - **Bozkurt:** gümüş-gri kurt, mavi parlayan gözler ve patiler, koşarken ruh izi. Ak Ejder ilk 3 ödülünden ve Kâbus zindan sandığından nadir düşer.
+  - **Ak Geyik:** beyaz geyik, altın parlayan boynuzlar, koşarken altın ışık. Araştırmanın son adımını bitirenlere verilir; Demirci'de 20.000 Demir Tozu.
+- Bu sürümde model paketi bir kez yeniden indirilir.
+
 ## v0.37.0
 - **Binekler!** Atına bin, bozkırda dörtnala koş.
   - **Kır At:** hız +%40. Tüccar'da (Sv 10+, 20.000 altın).
