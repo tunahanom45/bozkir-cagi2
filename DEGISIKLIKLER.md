@@ -1,5 +1,17 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.27.0
+- **Kadim efsun (6. ve 7. satır):** 5 efsun satırı dolu eşyaya Kadim Efsun Taşı ile altın renkli 6. (%60) ve 7. (%35) satır eklenir; normalden ~1,5 kat güçlüdür. Başarısızlıkta yalnızca taş gider, eşya bozulmaz.
+- **Kadim Yenileme Taşı:** yalnızca kadim satırları yeniden belirler; normal satırlara dokunmaz. Normal efsun taşları da kadim satırları korur.
+- **Nitelik Aktar:** Demirci'de bir eşyanın efsun satırını aynı türden başka bir eşyaya aktar (Nitelik Taşı + altın). Kaynak eşya yok olur. Nitelik Taşı Tüccar'da 1500 altın.
+- Kadim taşlar bosslardan ve dünya bossunun ilk 3'ünden düşer.
+- **Oto av süresi artık oynayarak kazanılıyor** (her gün kendiliğinden eklenmez):
+  - Elle avlarken canavarla dövüştüğün süre oto av süresine eklenir (günde en çok 6 sa 45 dk).
+  - Katkı verdiğin her dünya bossu/etkinlik +15 dk (günde 6 kez). Zindanlar gelince her zindan +15 dk (günde 15 kez).
+  - Yeni karakterler 2 saatle başlar; kazandığın süre birikir ve ertesi güne aktarılır. Günde en çok 8 saat droplu oto av yapılır.
+  - Süre bitince oto av kapanmaz, **dropsuz** devam eder: yalnızca TP ve görev ilerlemesi, eşya ve altın düşmez.
+  - Sohbete **/avsure** yazarak biriken ve bugün kazandığın süreyi görebilirsin.
+
 ## v0.26.1 — Oto av süresi artık birikiyor
 - Oto av süresi artık **birikir**: her gün **5 saat** eklenir, kullanmadığın süre kaybolmaz ve en fazla **35 saate** (7 gün) kadar birikir. Örneğin 2 gün hiç kullanmazsan üçüncü gün 15 saatin olur. Kalan süre düğmede yazar.
 - GM: `/otoav bakiye <saniye>` biriken süreyi ayarlar, `/otoav sifirla` 5 saate çeker.

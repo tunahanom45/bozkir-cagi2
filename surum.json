@@ -1,7 +1,7 @@
 {
-  "version": "0.26.1",
-  "pck": "oyun_0.26.1.pck",
-  "sha256": "5a83ed728f643ea5813c21fc2a663e18b28d20fb378d286f2bb2cdaac46a029d",
+  "version": "0.27.0",
+  "pck": "oyun_0.27.0.pck",
+  "sha256": "f85ef81943a06dcbc8a1949cef85d2f2edcb7e4cd9d7110f832539c653207042",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- Oto av süresi artık **birikir**: her gün **5 saat** eklenir, kullanmadığın süre kaybolmaz ve en fazla **35 saate** (7 gün) kadar birikir. Örneğin 2 gün hiç kullanmazsan üçüncü gün 15 saatin olur. Kalan süre düğmede yazar.\n- GM: `/otoav bakiye <saniye>` biriken süreyi ayarlar, `/otoav sifirla` 5 saate çeker."
+  "notes": "- **Kadim efsun (6. ve 7. satır):** 5 efsun satırı dolu eşyaya Kadim Efsun Taşı ile altın renkli 6. (%60) ve 7. (%35) satır eklenir; normalden ~1,5 kat güçlüdür. Başarısızlıkta yalnızca taş gider, eşya bozulmaz.\n- **Kadim Yenileme Taşı:** yalnızca kadim satırları yeniden belirler; normal satırlara dokunmaz. Normal efsun taşları da kadim satırları korur.\n- **Nitelik Aktar:** Demirci'de bir eşyanın efsun satırını aynı türden başka bir eşyaya aktar (Nitelik Taşı + altın). Kaynak eşya yok olur. Nitelik Taşı Tüccar'da 1500 altın.\n- Kadim taşlar bosslardan ve dünya bossunun ilk 3'ünden düşer.\n- **Oto av süresi artık oynayarak kazanılıyor** (her gün kendiliğinden eklenmez):\n  - Elle avlarken canavarla dövüştüğün süre oto av süresine eklenir (günde en çok 6 sa 45 dk).\n  - Katkı verdiğin her dünya bossu/etkinlik +15 dk (günde 6 kez). Zindanlar gelince her zindan +15 dk (günde 15 kez).\n  - Yeni karakterler 2 saatle başlar; kazandığın süre birikir ve ertesi güne aktarılır. Günde en çok 8 saat droplu oto av yapılır.\n  - Süre bitince oto av kapanmaz, **dropsuz** devam eder: yalnızca TP ve görev ilerlemesi, eşya ve altın düşmez.\n  - Sohbete **/avsure** yazarak biriken ve bugün kazandığın süreyi görebilirsin."
 }
