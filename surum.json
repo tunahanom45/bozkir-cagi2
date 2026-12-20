@@ -1,7 +1,7 @@
 {
-  "version": "0.33.0",
-  "pck": "oyun_0.33.0.pck",
-  "sha256": "e8e98c732409c661e7b97353ca459004fb0adb0a3e9df6ded37b0b5637ee1cfa",
+  "version": "0.34.0",
+  "pck": "oyun_0.34.0.pck",
+  "sha256": "d79593ba2b90608279ce0bd3d1097647bf92b6b877bdf994d2d2b8ff465900cf",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Canavar ve boss dengesi:** tüm canavarlar seviye sırasına göre düzgün artan bir eğriye çekildi.\n  - Normal canavarlar daha az canlı (seviyene uygun eşyayla ~6 vuruş), saldırıları seviyeyle düzenli artar.\n  - Bosslar aynı seviyedeki normalin ~18 katı can, ~2 katı saldırı; TP ve altın ödülleri seviyeyle orantılı.\n  - Ganimet kademeleri düzeltildi: düşük seviyeli canavar/boss artık çok yüksek kademe eşya düşürmez; bosslar kendi kademesinin eşyasını belirgin oranda düşürür.\n  - Ak Ejder ve zindan bossları da yeni eğriye göre ayarlandı."
+  "notes": "- **Oyuncu pazarı (tezgâh):** köyde çanta penceresindeki **Tezgâh Kur** düğmesi ya da **/tezgah** ile 8 yuvalı tezgâh aç, eşyalarına fiyat koy, başlık yaz. Tezgâh açıkken yerinden kıpırdayamazsın; başında tabela görünür.\n  - Başkasının tezgâhına tıkla ya da E'ye bas: eşyaları (efsun satırlarıyla) gör ve satın al. Satıcıya %3 komisyon kesilerek altın gider.\n  - Oyundan çıkınca ya da tezgâhı kapatınca satılmayan eşyalar çantana döner.\n- **Düello:** bir oyuncuya tıklayıp **Düello teklif et** ya da **/duello <ad>**. Kabul edilince 3-2-1 ve 25 m'lik halka.\n  - Canı 1'e inen ya da halkadan çıkan kaybeder; kimse ölmez, kayıp yok. 3 dakika dolarsa canı yüksek olan kazanır.\n  - Galibiyetler sıralamada (O) **Düello** sütununda."
 }

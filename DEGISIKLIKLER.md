@@ -1,5 +1,13 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.34.0
+- **Oyuncu pazarı (tezgâh):** köyde çanta penceresindeki **Tezgâh Kur** düğmesi ya da **/tezgah** ile 8 yuvalı tezgâh aç, eşyalarına fiyat koy, başlık yaz. Tezgâh açıkken yerinden kıpırdayamazsın; başında tabela görünür.
+  - Başkasının tezgâhına tıkla ya da E'ye bas: eşyaları (efsun satırlarıyla) gör ve satın al. Satıcıya %3 komisyon kesilerek altın gider.
+  - Oyundan çıkınca ya da tezgâhı kapatınca satılmayan eşyalar çantana döner.
+- **Düello:** bir oyuncuya tıklayıp **Düello teklif et** ya da **/duello <ad>**. Kabul edilince 3-2-1 ve 25 m'lik halka.
+  - Canı 1'e inen ya da halkadan çıkan kaybeder; kimse ölmez, kayıp yok. 3 dakika dolarsa canı yüksek olan kazanır.
+  - Galibiyetler sıralamada (O) **Düello** sütununda.
+
 ## v0.33.0
 - **Canavar ve boss dengesi:** tüm canavarlar seviye sırasına göre düzgün artan bir eğriye çekildi.
   - Normal canavarlar daha az canlı (seviyene uygun eşyayla ~6 vuruş), saldırıları seviyeyle düzenli artar.
