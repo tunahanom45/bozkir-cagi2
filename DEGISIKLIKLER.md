@@ -1,5 +1,10 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.28.0
+- **Günlük Buyruklar (J):** her gün seviyene uygun 3 görev (canavar, boss, malzeme, balık, sandık, Kor Ocağı, araştırma, Ak Ejder). Her biri TP, altın ve taş/Çiy verir. Üçünü bitirince **Günün Sandığı** açılır (Koruma Mührü, bazen Ek Efsun Taşı). Bitmemiş bir görevi günde bir kez 200 altına değiştirebilirsin.
+- **Bozkır Armağanı:** her gün ilk girişte 7 günlük döngüden ödül al. Gün kaçırırsan sıra sıfırlanmaz; 7. gün nadir sandık.
+- **Ganimet Rehberi (G):** bir eşyanın nereden düştüğünü (canavar, boss, dükkân, balık, görev…) ya da bir canavarın ne düşürdüğünü gör.
+
 ## v0.27.0
 - **Kadim efsun (6. ve 7. satır):** 5 efsun satırı dolu eşyaya Kadim Efsun Taşı ile altın renkli 6. (%60) ve 7. (%35) satır eklenir; normalden ~1,5 kat güçlüdür. Başarısızlıkta yalnızca taş gider, eşya bozulmaz.
 - **Kadim Yenileme Taşı:** yalnızca kadim satırları yeniden belirler; normal satırlara dokunmaz. Normal efsun taşları da kadim satırları korur.

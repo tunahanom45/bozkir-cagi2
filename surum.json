@@ -1,7 +1,7 @@
 {
-  "version": "0.27.0",
-  "pck": "oyun_0.27.0.pck",
-  "sha256": "f85ef81943a06dcbc8a1949cef85d2f2edcb7e4cd9d7110f832539c653207042",
+  "version": "0.28.0",
+  "pck": "oyun_0.28.0.pck",
+  "sha256": "c71cddcae9c3a0c1edccccabcdbb4b360bd10e5516ea83ca99cbaef4fa5fe128",
   "varlik": 4,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Kadim efsun (6. ve 7. satır):** 5 efsun satırı dolu eşyaya Kadim Efsun Taşı ile altın renkli 6. (%60) ve 7. (%35) satır eklenir; normalden ~1,5 kat güçlüdür. Başarısızlıkta yalnızca taş gider, eşya bozulmaz.\n- **Kadim Yenileme Taşı:** yalnızca kadim satırları yeniden belirler; normal satırlara dokunmaz. Normal efsun taşları da kadim satırları korur.\n- **Nitelik Aktar:** Demirci'de bir eşyanın efsun satırını aynı türden başka bir eşyaya aktar (Nitelik Taşı + altın). Kaynak eşya yok olur. Nitelik Taşı Tüccar'da 1500 altın.\n- Kadim taşlar bosslardan ve dünya bossunun ilk 3'ünden düşer.\n- **Oto av süresi artık oynayarak kazanılıyor** (her gün kendiliğinden eklenmez):\n  - Elle avlarken canavarla dövüştüğün süre oto av süresine eklenir (günde en çok 6 sa 45 dk).\n  - Katkı verdiğin her dünya bossu/etkinlik +15 dk (günde 6 kez). Zindanlar gelince her zindan +15 dk (günde 15 kez).\n  - Yeni karakterler 2 saatle başlar; kazandığın süre birikir ve ertesi güne aktarılır. Günde en çok 8 saat droplu oto av yapılır.\n  - Süre bitince oto av kapanmaz, **dropsuz** devam eder: yalnızca TP ve görev ilerlemesi, eşya ve altın düşmez.\n  - Sohbete **/avsure** yazarak biriken ve bugün kazandığın süreyi görebilirsin."
+  "notes": "- **Günlük Buyruklar (J):** her gün seviyene uygun 3 görev (canavar, boss, malzeme, balık, sandık, Kor Ocağı, araştırma, Ak Ejder). Her biri TP, altın ve taş/Çiy verir. Üçünü bitirince **Günün Sandığı** açılır (Koruma Mührü, bazen Ek Efsun Taşı). Bitmemiş bir görevi günde bir kez 200 altına değiştirebilirsin.\n- **Bozkır Armağanı:** her gün ilk girişte 7 günlük döngüden ödül al. Gün kaçırırsan sıra sıfırlanmaz; 7. gün nadir sandık.\n- **Ganimet Rehberi (G):** bir eşyanın nereden düştüğünü (canavar, boss, dükkân, balık, görev…) ya da bir canavarın ne düşürdüğünü gör."
 }
