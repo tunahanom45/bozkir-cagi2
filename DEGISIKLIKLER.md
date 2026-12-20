@@ -1,5 +1,11 @@
 # Bozkır Çağı — Değişiklik Notları
 
+## v0.38.1
+- **Binekler doğallaştırıldı:** biraz daha küçük; parıltılar, ışık izleri ve zırh plakaları kaldırıldı.
+  - Doğal renkler: Kır At doru (siyah yele ve kuyruk), Ak Boz At kirli beyaz-gri, Bozkurt gri-kahve, Ak Geyik açık kahve (kemik renkli boynuz).
+  - Parlamayan, hafif tüy dokulu yüzey; daha yumuşak hatlar.
+  - Sade koyu deri eyer, kayışlar, üzengi ve dizgin. Koşarken yalnızca hafif toz.
+
 ## v0.38.0
 - **Binekler küçültüldü:** atlar artık karakterlere uygun boyda; binici ata ata biner gibi oturur, bacaklar gövdeye girmez. Binekteyken silah gizlenir.
 - **Eyer ve koşum:** tüm bineklerde eyer, eyer örtüsü, kayışlar ve dizgin.

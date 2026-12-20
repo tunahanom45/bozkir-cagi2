@@ -1,7 +1,7 @@
 {
-  "version": "0.38.0",
-  "pck": "oyun_0.38.0.pck",
-  "sha256": "85dd807a8b3f95a0eb3f0a995e30f08d3e0329fbe9efd3bda8578d1d2ca8da32",
+  "version": "0.38.1",
+  "pck": "oyun_0.38.1.pck",
+  "sha256": "0b56072ecb9082c819772ba5b2cf422d27c9e00ea4f37706809ba744d2cd850b",
   "varlik": 6,
   "exe": {
     "Windows": {
@@ -10,5 +10,5 @@
       "sha256": "ca15056f5bcc5cea3c6e29f63230fdc5b6ca25b43241a8eb6d3fb7a8eaec1cc4"
     }
   },
-  "notes": "- **Binekler küçültüldü:** atlar artık karakterlere uygun boyda; binici ata ata biner gibi oturur, bacaklar gövdeye girmez. Binekteyken silah gizlenir.\n- **Eyer ve koşum:** tüm bineklerde eyer, eyer örtüsü, kayışlar ve dizgin.\n- **Yeni efsanevi binekler (hız +%75, Sv 20+):**\n  - **Bozkurt:** gümüş-gri kurt, mavi parlayan gözler ve patiler, koşarken ruh izi. Ak Ejder ilk 3 ödülünden ve Kâbus zindan sandığından nadir düşer.\n  - **Ak Geyik:** beyaz geyik, altın parlayan boynuzlar, koşarken altın ışık. Araştırmanın son adımını bitirenlere verilir; Demirci'de 20.000 Demir Tozu.\n- Bu sürümde model paketi bir kez yeniden indirilir."
+  "notes": "- **Binekler doğallaştırıldı:** biraz daha küçük; parıltılar, ışık izleri ve zırh plakaları kaldırıldı.\n  - Doğal renkler: Kır At doru (siyah yele ve kuyruk), Ak Boz At kirli beyaz-gri, Bozkurt gri-kahve, Ak Geyik açık kahve (kemik renkli boynuz).\n  - Parlamayan, hafif tüy dokulu yüzey; daha yumuşak hatlar.\n  - Sade koyu deri eyer, kayışlar, üzengi ve dizgin. Koşarken yalnızca hafif toz."
 }
